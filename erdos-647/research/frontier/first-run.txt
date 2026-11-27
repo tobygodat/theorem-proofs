@@ -1,0 +1,7 @@
+interval (10000000000000000000000, 10000001000000000000000]
+multiples of 360360 2775002775
+after 17,19,23,29 108815040
+after all 13-shift filters 9307
+excluded by factorization 9307
+largest shift in factorization stage 90
+unresolved 0

@@ -1,0 +1,109 @@
+==============================================================================
+1. CORE ANALYTIC CONSTANTS & EXPONENT IDENTITIES
+==============================================================================
+b = e*log(2)                = 1.884169385364
+1 / (e*log(2))              = 0.530737845423
+s = 1 / log(2)              = 1.442695040889
+2*b - 2 (quadratic vs b)    = 1.768338770727  (margin b - (2b-2) = 0.115830614636 > 0)
+2*log(2)                    = 1.386294361120
+c_0 = 2(2log2)-1-(2log2)ln  = 1.319777489483
+kappa = e^(-gamma)*c_0      = 0.741001587669,  2*kappa = 1.482003175337,  1/kappa = 1.349524773822
+s_* (far-tail minimizer)    = 2.108046124335
+alpha = (2^s_* - 1)/(s_*-1) = 2.988206297808
+q_* = 1 / (2*(s_* - 1))     = 0.451244753281
+I_Pois(alpha/log(2))        = 2.988206297808  (matches alpha: 4.44e-16)
+c_* (Thm 3, 2-tier s(D))    = 0.612859516602
+c_* (Thm 3, 1-tier s(D))    = 2.079441541680
+C'_* = c_* / b^2 (D(X))     = 0.172631899189
+[PASS] All constant identities verified to < 1e-12.
+
+==============================================================================
+2. THEOREM 1: SPECTRAL / SUM-OF-SQUARES OBSTRUCTION BELOW e*log(2)
+==============================================================================
+Part 2A: Multi-shell Gronwall margin check for beta in [1.0, 1.88]
+  beta       u    lam0    eps1    m   I(r_p)    theta  min_margin   up_margin
+ 1.000  1.3863  0.0661  0.0661   60  0.61942  0.84872    0.434435    0.443395
+ 1.200  1.3863  0.0661  0.0661   60  0.61942  0.84872    0.234435    0.243395
+ 1.386  1.3863  0.0661  0.0661   60  0.61942  0.84872    0.048145    0.057105
+ 1.500  1.5000  0.0510  0.0510   80  0.70964  0.86271    0.035041    0.043007
+ 1.700  1.7000  0.0244  0.0244  176  0.86398  0.87825    0.015098    0.019767
+ 1.800  1.8000  0.0112  0.0112  394  0.93861  0.88235    0.006510    0.008839
+ 1.850  1.8500  0.0045  0.0045  984  0.97524  0.88360    0.002570    0.003552
+ 1.880  1.8800  0.0006  0.0006 8126  0.99699  0.88411    0.000308    0.000431
+
+Part 2B: Exact Charlier Jacobi matrix minimum eigenvalue lambda_min(Pi_R Z Pi_R)
+     mu     R   lam_min(J_{R+1})   (sqrt(mu)-sqrt(R))^2   mu-2*sqrt(mu*R)
+   50.0     5          29.896190              23.377223         18.377223
+  100.0    10          55.785945              46.754447         36.754447
+  100.0    25          31.965713              25.000000          0.000000
+  400.0    40         203.231342             187.017787        147.017787
+ 1000.0   100         490.711833             467.544468        367.544468
+ 1000.0   250         266.770173             250.000000          0.000000
+
+Part 2C: Exact 6-var degree-1 Rayleigh min = 1.072078 >= Thm 1 LB = -1.148275
+[PASS] Theorem 1 shell margins, Charlier edge, and spectral lower bound verified.
+
+==============================================================================
+3. THEOREM 2: EXACT NON-IDENTICAL SUBSET PERTURBATION Q(B)
+==============================================================================
+Non-identical N = 12 primes in [101, 157], S = 45.0
+q_i range = [0.2866, 0.4455], sum(q_i) = 4.3508, sum(o_i) = 6.9690
+  R = 1: sum(Q) = 1.000000000000002, Q(0) = +0.00e+00, min(Q) = +0.000000e+00, max err over all 13 subsets |T|<=1: 4.44e-16
+  R = 2: sum(Q) = 1.000000000000001, Q(0) = +0.00e+00, min(Q) = +0.000000e+00, max err over all 79 subsets |T|<=2: 4.44e-16
+  R = 3: sum(Q) = 1.000000000000002, Q(0) = +0.00e+00, min(Q) = +0.000000e+00, max err over all 299 subsets |T|<=3: 4.44e-16
+  R = 4: sum(Q) = 0.999999999999999, Q(0) = +0.00e+00, min(Q) = +0.000000e+00, max err over all 794 subsets |T|<=4: 4.44e-16
+[PASS] Exact non-identical subset perturbation Q(B) verified across all 2^12 states & all subsets |T|<=R.
+
+==============================================================================
+4. THEOREM 3: EXACT POISSON-DIRICHLET RETENTION LAW Psi(r) & SUB-POWER s(D)
+==============================================================================
+Closed-form benchmarks:
+  G_1(1)   = e^(-gamma)           = 0.5614594836
+  G_e/2(1) = e^(-gamma*e/2)/G(..) = 0.3771422628
+  G_2(1)   = e^(-2*gamma)/2       = 0.1576183758
+  G_e(1)   = e^(-gamma*e)/G(1+e)  = 0.0488746415
+  Psi(2)   = e^(-gamma)           = 0.5614594836  (exact = kappa / c_0)
+  Psi(4)   = e^(-3*gamma) / 3     = 0.0589975546  (exact 1D Dickman integral)
+  Jensen bounds on Psi(e): [0.24492107, 0.37714226]
+
+Monte Carlo + Exact Subset-Sum DP verification of Psi(r) (N = 12,000 samples per r):
+      r  s=log2(r)   Psi(r) est        SE   Exact/G_r(1) P(S<=1) est   G_r(1) ex
+    2.0   1.000000     0.557394  0.002706       0.561459    0.153083    0.157618
+      e   1.442695     0.288396  0.002611            n/a    0.050833    0.048875
+    3.0   1.584963     0.210265  0.002348            n/a    0.031083    0.029499
+    4.0   2.000000     0.059799  0.001312       0.058998    0.004833    0.004141
+
+Exact piecewise-linear theta_0-oscillation of Psi(e; theta_0) at critical saddle r = e:
+  Psi(e) = E[F(Pi_e)^(1/log2)] = 0.288396
+  Psi(e; theta_0) range over theta_0 in [0,1): [0.285519, 0.294036] (rel amplitude 2.953%)
+
+Part 4B: Parameter audit for Theorem 3 Part 3 (unconditional sub-power s(D) bound)
+  Holder geometric decay ratio (theta=2^-0.5): 0.481551 < 1
+  1/5-moment exponent at lambda=0: -0.228136 < 0, at lambda=1: -0.076834 < 0
+  Block j_0 = (w, 2L^3.1] harmonic sum:        0.497915 < 0.6
+  Quadratic term Gamma^2 * ell / V exponent:   -0.115831 < 0
+  Critical 2-tier constant c_* = (b-1)*log2:   0.612860
+[PASS] All Theorem 3 retention laws and sub-power s(D) inequalities verified.
+
+==============================================================================
+5. THEOREM 4: PHASE DIAGRAM OF CONSECUTIVE GENUINE PASSING WINDOWS IN [1, V^3]
+==============================================================================
+     u         Regime    eta*(u)  lambda*(u)  Gap u - eta*        vs prior record
+0.2500   Sub-critical   0.132684    0.867316      0.117316    external (D_0, D_I]
+0.5000   Sub-critical   0.265369    0.734631      0.234631    external (D_0, D_I]
+0.8925   Sub-critical   0.473684    0.526316      0.418816    external (D_0, D_I]
+1.0000   Sub-critical   0.530738    0.469262      0.469262  beats 0.46 -> 0.5307!
+1.3863   Sub-critical   0.735762    0.264238      0.650538 inside D_0 = exp(V^10/19)
+1.5000   Sub-critical   0.796107    0.203893      0.703893 inside D_0 = exp(V^10/19)
+1.8842 Super-critical   1.000044    0.000000      0.884156    matches c*V*sqrt(U)
+2.0000 Super-critical   1.172143    0.000000      0.827857     V^(I_Pois)*sqrt(U)
+2.2500 Super-critical   1.575992    0.000000      0.674008     V^(I_Pois)*sqrt(U)
+2.5000 Super-critical   2.019999    0.000000      0.480001     V^(I_Pois)*sqrt(U)
+2.7500 Super-critical   2.500133    0.000000      0.249867     V^(I_Pois)*sqrt(U)
+2.9882 Super-critical   2.988206    0.000000     -0.000000    full tail u = alpha
+
+Case 1A/1B split u_split = (9/19)*b = 0.892501 (for u >= u_split, D_I <= D_0).
+At u = 1: lambda*(1) = 0.469262 < 10/19 = 0.526316, eta*(1) = 0.530738 > 0.5 > 0.46.
+[PASS] Theorem 4 phase diagram and Case 1A/1B split verified.
+
+ALL VERIFICATION CHECKS PASSED.

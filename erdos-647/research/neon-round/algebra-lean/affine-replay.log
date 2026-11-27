@@ -1,0 +1,8 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+=== Compiling AffineF2.lean ===
+'Erdos647AffineF2.even_square_product_of_smooth_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647AffineF2.no_even_distinct_prod_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647AffineF2.f2_affine_independence_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647AffineF2.at_most_card_plus_one_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Kernel-checking AffineF2 ===
+replaying AffineF2

@@ -1,0 +1,28 @@
+Small recurrence and direct divisor sums agree for 2 <= n <= 2000.
+Doubling counterexample (n, E(n), E(2n)): 27 5 4
+Even-source and odd-source maxima (excess, m)
+120 (2, 118) (3, 119)
+744864120 (104, 744863840) (1, 744864119)
+1489728240 (40, 1489728216) (63, 1489728231)
+Unique maximizing source at u, tau(m), tau(2m), doubled excess: 744863840 384 448 -112
+Six even shifts: (k, forced divisor, largest multiple passing)
+[(2, 4, 8), (4, 8, 32), (4, 12, 12), (2, 6, 6), (12, 36, 108), (6, 18, 54), (2, 10, 10), (4, 20, 20), (6, 30, 30), (8, 40, 80), (2, 14, 14), (4, 28, 28), (6, 42, 42), (8, 56, 112), (10, 70, 490), (12, 84, 84)]
+Passing even n from 14 to 500: [16, 24, 36, 48, 120]
+All sources handing off the 210 record before expiry: [(216, 16), (220, 12), (222, 8)]
+Primorials: y, w, tau(w), successor s, reserve w+tau(w)-s
+5 30 8 35 3
+7 210 16 216 10
+11 2310 32 2328 14
+13 30030 64 30060 34
+17 510510 128 510600 38
+19 9699690 256 9699840 106
+23 223092870 512 223093288 94
+29 6469693230 1024 6469694000 254
+31 200560490130 2048 200560491936 242
+37 7420738134810 4096 7420738138632 274
+First three strict records with w+tau(w)-2 = 360360*t in 1 <= t <= 1000
+40 14414400 14414370 32 14414376 26
+42 15135120 15135090 32 15135096 26
+47 16936920 16936850 72 16936878 44
+Endpoint with three ties (n, record, D, successor, reserve): 177521263920 177521263794 128 177521263815 107
+tau(n-k) for k=1..6, first failure, total failures: [2, 4, 4, 6, 4, 8] 7 13

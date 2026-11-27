@@ -1,0 +1,9 @@
+{
+  "fixed_passes_total": 640000000000,
+  "fixed_distinct": 625605649871,
+  "batch_classes": 475200,
+  "batch_distinct": 385819597773,
+  "fixed_batch_overlap": 3110715824,
+  "total_multiplier_tests": 1025819597773,
+  "distinct_n": 1008314531820
+}

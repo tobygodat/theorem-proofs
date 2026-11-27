@@ -1,0 +1,181 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=.87in,bottom=.87in]{geometry}
+\usepackage{amsmath,amssymb,microtype,xcolor}
+\usepackage[colorlinks=true,urlcolor=blue!55!black]{hyperref}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ep}{\varepsilon}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.45em}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\raggedbottom
+\begin{document}
+{\Large\bfseries The typical excess in the Erd\H{o}s--Selfridge problem}\par
+{\small Research note \hfill 27 November 2026}
+
+For $n\ge2$, put $E(n)=\max_{1\le k<n}\{\tau(n-k)-k\}$, where $\tau$ counts positive
+divisors. The prize question asks whether $E(n)\le2$ at any integer $n>24$.
+All logarithms below are natural.
+
+\textbf{Theorem 1.} For every $\ep>0$, the proportion of integers $n\le X$ for which
+\[
+    (\log n)^{\alpha-\ep}\le E(n)\le(\log n)^{\alpha+\ep}
+\]
+tends to one as $X\to\infty$. The exponent is
+\[
+   \alpha=\min_{s>1}\frac{2^s-1}{s-1}
+          =t_0\log 2=2.9882062978\ldots,
+   \qquad t_0(1+\log 2-\log t_0)=1,\quad t_0>2.
+\]
+
+\textbf{Upper bound.} For real $s>1$, let $h_s=\tau^s*\mu$, with $\mu$ the
+M\"obius function and $\tau^s(m)=\tau(m)^s$. This is multiplicative with
+$h_s(p^j)=(j+1)^s-j^s\ge0$. Summing $\tau^s=1*h_s$ up to $Y$ gives
+\[
+ \sum_{m\le Y}\tau(m)^s
+ \le Y\prod_{p\le Y}\left(1+\frac{2^s-1}{p}+O_s(p^{-2})\right)
+ \ll_s Y(\log Y)^{2^s-1}.
+\]
+The error term follows by summing $(j+1)^s/p^j$ over $j\ge2$. The final estimate
+uses Mertens' theorem. A given $m$ can cause $E(n)>V$ for at most
+$(\tau(m)-V)_+$ integers $n=m+k$. Thus for $Y\ge3$ and $V>0$,
+\[
+  \#\{2\le n\le Y:E(n)>V\}\ll_s
+           Y(\log Y)^{2^s-1}V^{1-s}.
+\]
+Taking $Y=2X$, $V=(\log X)^{\alpha+\ep}$ and the minimizing $s$ gives $o(X)$.
+Differentiation at the minimum gives $(s-1)2^s\log2=2^s-1$. Setting $t_0=2^s$
+yields the displayed equation. Its left side decreases from $2$ to $-\infty$ for
+$t_0>2$, proving uniqueness.
+
+\textbf{Lower bound from a published short-interval theorem.} Let $L=\log X$,
+$0<\gamma<\alpha$, $H=\lfloor L^\gamma\rfloor$, and $Q(t)=t\log t-t+1$.
+Choose $t>\max(1,\gamma/\log2)$ with $Q(t)<\gamma$. Such a $t$ exists since
+$Q(u)<u\log2$ for $1\le u<t_0$ and $Q(1)=0$.
+Put $j=\lceil t\log L\rceil$. Goudout's Theorem~1 gives an integer with exactly $j$
+distinct prime factors in almost every interval $(x,x+H]$ with $X\le x\le2X$.
+Indeed its expected count is $H\delta_j(X)=L^{\gamma-Q(t)+o(1)}\to\infty$.
+For integer $H$ the count is constant on each $[a,a+1)$, so this also holds
+for integer endpoints. Set $x=n-H-1$ and discard $O(H)$ points at the
+dyadic boundary. Then some $m=n-k$ with $1\le k\le H$ has
+$\tau(m)\ge2^j\ge L^{t\log2}>2H$ for large $X$. Hence $E(n)>H$ for
+all but $o(X)$ integers in $[X,2X]$.
+Taking $\gamma$ strictly between $\alpha-\ep$ and $\alpha$ absorbs the floor and
+the change from $\log X$ to $\log n$. Summing dyadic intervals proves the theorem.
+\hfill$\square$
+
+\newpage
+{\large\bfseries A uniform lower bound in translated intervals}
+
+\textbf{Theorem 2.} Fix $0<\gamma<\alpha$. There exists $b>0$ such that for
+all large integers $X$, every interval $I$ of $X$ consecutive integers satisfies,
+with $L=\log X$ and $H=\lfloor L^\gamma\rfloor$,
+\[
+ \#\{n\in I:n>H,\ \tau(n-k)\le k+H\ \text{for every }1\le k\le H\}
+       \ \le\ X\exp(-L^b).
+\]
+For example, $\gamma=2$ permits $b=1/10$.
+
+Choose $t$ as in Theorem~1 and then $\theta<1$ positive and sufficiently close
+to $1$ that $I_\theta(t)=t\log(t/\theta)-t+\theta<\gamma$. Fix
+\[
+  0<b<\min\{\gamma-I_\theta(t),\,1-\theta\}.
+\]
+For the numerical example take $t=3$ and $\theta=4/5$, giving
+$I_\theta(t)\approx1.76527$. Let $\mathcal P$ be the primes in
+$(H,z]$, $z=\exp(L^\theta)$, and choose one independent uniform residue modulo
+each $p\in\mathcal P$. For a fixed shift $k\le H$, write $W_k$ for the number of
+these residues equal to $k\bmod p$. Its law is the same for every $k$.
+
+\textbf{One shift.} Write $\mu_P=\sum_{p\in\mathcal P}1/p=(\theta+o(1))\log L$.
+With $\ell=\lceil t\log L\rceil$ and $q=\Prob(W_k\ge\ell)$, we claim
+\[
+                     q=L^{-I_\theta(t)+o(1)}.
+\]
+For fixed $\rho>1$ one has
+$\log\E\rho^{W_k}=(\rho-1)\mu_P+O_\rho(\sum_{p>H}p^{-2})$.
+Markov's inequality with $\rho=t/\theta$ gives the upper bound. For the lower
+bound, weight the model by $\rho^{W_k}/\E\rho^{W_k}$ with
+$\rho=(t+\delta)/\theta$ and $\delta>0$. Under this law each prime independently
+contributes with probability $\rho/(p+\rho-1)$. The mean of $W_k$ is
+$(t+\delta+o(1))\log L$ and its variance is $O(\log L)$.
+The interval $[\ell,(t+2\delta)\log L]$ has tilted probability $1-o(1)$.
+Undoing the weight there gives a lower exponent at least
+$(\rho-1)\theta-(t+2\delta)\log\rho$. Letting $\delta\downarrow0$ proves the claim.
+
+\textbf{Several shifts.} Test only $1\le k\le M=\lceil 2L^b/q\rceil\le H$, and let
+$V$ count the events $A_k=\{W_k\ge\ell\}$. Write $\lambda=Mq\sim2L^b$.
+At a fixed prime at most one label $k$ occurs. For increasing functions of
+disjoint sets of labels, subtracting their values at the all-zero vector gives
+nonnegative functions whose product vanishes. Their covariance is nonpositive.
+This property, negative association, persists under independent unions by
+conditioning on each block in turn. It passes to increasing functions of
+disjoint blocks, here the columns for different $k$. It holds for two decreasing
+functions by changing both signs. Products of nonnegative indicators, or of their
+complements, therefore give the model estimates
+\[
+ \Prob_m(V=0)\le e^{-\lambda},\qquad
+ \E_m\binom Vj\le\binom Mj q^j\le\lambda^j/j!.
+\]
+For actual $n>H$, take the residues of $n$. If $A_k$ occurs, all products of
+subsets of the $W_k$ primes divide $n-k$. Hence $\tau(n-k)\ge2^\ell>2H\ge k+H$
+eventually. It remains to bound the actual probability of $V=0$.
+
+\newpage
+{\large\bfseries Comparing the residue model with an interval}
+
+Let $R$ be the least even integer at least $10\lambda$ and set
+$T=\lceil100(1+\gamma)R\log L\rceil$. For a set $J$ of $r$ shifts,
+$1\le r\le R$, write $F_J$ for the indicator of their joint occurrence.
+It depends on $N=r|\mathcal P|\le rz$ bits $X_{p,k}$, indexed by
+$p\in\mathcal P$, $k\in J$. Extend the definition to every bit vector by
+testing all the column sums. Put $U=\sum_{p,k}X_{p,k}$. In the model this is
+the sum over primes of independent Bernoulli variables of means $r/p$, so
+$\E_m\binom UT\le(r\mu_P)^T/T!$.
+
+The multilinear expansion of $F_J$ has coefficients of absolute value at most
+$2^d$ at degree $d$, by Boolean M\"obius inversion. Its degree-$T$ truncation
+is exact if $U\le T$. Otherwise the error is at most
+\[
+ 1+\sum_{d=0}^T2^d\binom Ud\le(1+3^T)\binom UT,
+ \qquad \binom Ud\le\binom UT\binom Td.
+\]
+Under either distribution an incompatible monomial vanishes. A compatible
+one picks one residue class modulo a product of distinct primes. The Chinese
+remainder theorem makes its model probability the reciprocal of that product.
+Its frequency in $I$ differs by at most $1/X$, uniformly in the location of $I$.
+Applying this to the truncation and to all monomials in $\binom UT$ gives
+\[
+ |\E_I F_J-\E_m F_J|
+ \le 2(1+3^T)\frac{(r\mu_P)^T}{T!}+\frac{(10rz)^{T+1}}{X}.
+\]
+Indeed the total absolute coefficient for the rounding term is at most
+$\sum_{d\le T}2^d\binom Nd+(1+3^T)\binom NT$.
+
+Here $\mu_P\le2\log L$ eventually. The factorial bound gives a first error
+$O((12e/100)^T)=O(e^{-T})$. There are at most $(H+1)^{R+1}$ sets to compare,
+with logarithm at most $(1/100+o(1))T$. For the second term,
+$(T+1)\log(10Rz)=O(L^{b+\theta}\log L)=o(L)$. The sum of comparison errors
+is consequently $O(e^{-T/2}+X^{-1+o(1)})$.
+
+The upper Bonferroni sum of even order $R$ for $\Prob_I(V=0)$ can now be
+replaced by its model value with this total error. In the model the adjacent
+odd order bounds its difference from $\Prob_m(V=0)$ by
+$\E_m\binom V{R+1}\le(e\lambda/(R+1))^{R+1}$. Thus for large $X$
+\[
+ \Prob_I(V=0)\le e^{-\lambda}
+       +(e/10)^{R+1}+O(e^{-T/2}+X^{-1+o(1)})\le e^{-L^b}.
+\]
+This proves Theorem~2.\hfill$\square$
+
+Both exceptional-set estimates permit isolated integers with $E(n)\le2$.
+
+{\small
+\textbf{References.} P.~Erd\H{o}s, \href{https://www.renyi.hu/~p_erdos/1979-23.pdf}{\emph{Some unconventional problems in number theory}}, pp.~72--73.
+\'E.~Goudout, \href{https://arxiv.org/abs/1607.08666}{\emph{Lois locales de la fonction $\omega$ dans presque tous les petits intervalles}},
+Proc.\ London Math.\ Soc.\ 115 (2017), Theorem~1.
+The same optimized moment exponent appears in a bound for the hitting time of the
+subtractive divisor orbit in M.~Mantovanelli,
+\href{https://arxiv.org/html/2604.25446v3}{\emph{The subtractive divisor orbit}}, Theorem~1.3.}
+\end{document}

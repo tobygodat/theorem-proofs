@@ -1,0 +1,3 @@
+56 base_classes 2000 locally_admissible_triples 26622 selected 768 modulus 118058838256990350720 mean_best_cutoff_uniform [53.5845344  57.0869737  66.31728431]
+120 base_classes 2000 locally_admissible_triples 25839 selected 768 modulus 118058838256990350720 mean_best_cutoff_uniform [53.59913558 57.14739631 66.43052538]
+16 base_classes 2000 locally_admissible_triples 25839 selected 768 modulus 14757354782123793840 mean_best_cutoff_uniform [53.3109426  56.88766561 66.4376091 ]

@@ -1,0 +1,13 @@
+force 1 2 cutoffs by nonzero residue [2]
+force 2 4 cutoffs by nonzero residue [4]
+force 4 8 cutoffs by nonzero residue [8]
+force 8 24 cutoffs by nonzero residue [3, 3]
+force 24 72 cutoffs by nonzero residue [9, 9]
+force 72 360 cutoffs by nonzero residue [5, 5, 5, 5]
+force 360 2520 cutoffs by nonzero residue [7, 7, 7, 14, 7, 7]
+force 2520 27720 cutoffs by nonzero residue [11, 11, 11, 11, 55, 11, 99, 22, 99, 55]
+force 27720 360360 cutoffs by nonzero residue [13, 26, 26, 13, 260, 104, 13, 13, 65, 13, 65, 117]
+independently verified controls 3341
+independently verified distinct record and test endpoints 99
+unrestricted records strictly increasing 41
+maximum D^2/n through 10^18 3/5 at n 60 D 6

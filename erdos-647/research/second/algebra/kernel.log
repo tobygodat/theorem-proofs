@@ -1,0 +1,7 @@
+'Erdos647Powers.powerLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Powers.differenceLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Powers.noPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Powers.noShiftedPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Powers.twinsOfSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Powers.noShiftedDivisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Powers.noProperDivisor' depends on axioms: [propext, Classical.choice, Quot.sound]

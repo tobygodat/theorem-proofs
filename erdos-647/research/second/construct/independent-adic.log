@@ -1,0 +1,3 @@
+{"extra": 16, "modulus": 178097715235440, "maximum_sample_residue": 159074140024800, "indices": 180018, "rough_survivors": 112, "primality_masks": 112, "known_fourteen": false}
+{"extra": 56, "modulus": 1424781721883520, "maximum_sample_residue": 833817438974520, "indices": 180019, "rough_survivors": 90, "primality_masks": 90, "known_fourteen": false}
+{"extra": 120, "modulus": 1424781721883520, "maximum_sample_residue": 801439718559480, "indices": 180018, "rough_survivors": 89, "primality_masks": 89, "known_fourteen": false}

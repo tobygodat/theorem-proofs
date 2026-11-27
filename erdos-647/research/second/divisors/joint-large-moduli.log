@@ -1,0 +1,15 @@
+template 43
+second wheel 290177 residues 141987
+step 9419588158802421600 intercept 0 start 1 count 100000000 initial 73514 maximum 73514 wheel 146969 residues 57915 filters 6708 short 6419 middle 1
+template 47
+second wheel 347261 residues 178239
+step 442720643463713815200 intercept 0 start 1 count 100000000 initial 73514 maximum 73514 wheel 190747 residues 82485 filters 9582 short 9330 middle 1
+template 53
+second wheel 409457 residues 218595
+2953639880422312526899007954400 91576 56
+step 164249358725037825439200 intercept 0 start 1 count 100000000 initial 73514 maximum 91576 wheel 241133 residues 112095 filters 13140 short 13008 middle 2
+template 59
+second wheel 74971 residues 49855
+42962890527732862017912115735200 80901 27
+213904465694255233701149764017600 155726 8
+step 9690712164777231700912800 intercept 0 start 1 count 100000000 initial 73514 maximum 155726 wheel 290177 residues 141987 filters 16813 short 16666 middle 8

@@ -1,0 +1,5 @@
+cores 2473377 raw 74792124 invalid_2adic 15139778 coarse_join 1522270 distinct_Fermat_cells 3075804 cached_uses 375275
+indices 0 above_1e22 0 invalid_2adic 0 reached_modular_powers 0 anchors 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 finished_by_passing_count 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+real 18.67
+user 18.58
+sys 0.05

@@ -1,0 +1,43 @@
+{
+  "contiguous_inclusive": [
+    10000000000000000000001,
+    10001000000000000000000
+  ],
+  "first_scan": {
+    "crt_classes": 1452000,
+    "progression_points": 100439818696,
+    "pass_small_sieve": 9095655,
+    "pass_all_13": 0
+  },
+  "independent_scan": {
+    "crt_classes": 152064,
+    "progression_points": 63182932940,
+    "pass_small_sieve": 56161921,
+    "pass_all_13_fermat": 0
+  },
+  "targeted": {
+    "fixed_passes_total": 640000000000,
+    "fixed_distinct": 625605649871,
+    "batch_classes": 475200,
+    "batch_distinct": 385819597773,
+    "fixed_batch_overlap": 3110715824,
+    "total_multiplier_tests": 1025819597773,
+    "distinct_n": 1008314531820
+  },
+  "full_candidate_profiles": 94,
+  "first_failure_histogram": {
+    "7": 52,
+    "11": 20,
+    "13": 14,
+    "14": 2,
+    "15": 3,
+    "16": 2,
+    "18": 1
+  },
+  "prime_13_tuples": [
+    77733076741658784646200,
+    890482635311625756199800
+  ],
+  "best_prefix": 13297456963602241630200,
+  "min_global_gap": 258
+}

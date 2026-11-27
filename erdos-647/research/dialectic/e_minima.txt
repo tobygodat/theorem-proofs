@@ -1,0 +1,64 @@
+=== Dyadic Minima of E(n) and N(n) on [2^j, 2^(j+1)] ===
+j	range_hi	minE	n_minE	N(nE)	gcd(nE,360360)	first_fail	minN	n_minN	E(nN)	gcd(nN,360360)
+5	64	3	36	1	36	1	1	36	3	36
+6	128	3	120	2	120	1	1	72	6	72
+7	256	5	168	3	168	3	2	180	6	180
+8	512	5	360	2	360	3	2	360	5	360
+9	1024	6	780	6	780	1	2	720	10	360
+10	2048	5	1078	6	154	1	2	1232	16	616
+11	4096	7	3060	8	180	1	2	3065	31	5
+12	8192	7	4200	5	840	1	3	4576	24	1144
+13	16384	8	8398	8	26	1	3	9841	39	13
+14	32768	8	18000	9	360	1	3	26884	68	572
+15	65536	10	36000	9	360	2	4	42120	24	4680
+16	131072	9	91728	8	6552	1	4	76024	44	104
+17	262144	10	157080	9	9240	1	4	159854	82	2
+18	524288	10	357840	11	2520	2	3	360365	187	5
+19	1048576	12	556920	7	32760	1	4	573849	75	9
+20	2097152	12	1156140	9	180	1	4	1059849	123	63
+21	4194304	12	2228688	10	5544	2	5	2955908	64	4
+22	8388608	11	4989600	12	27720	2	5	5692521	159	3
+23	16777216	12	9547200	11	4680	1	4	10549449	271	9
+24	33554432	14	31839192	11	5544	1	5	18918905	427	5
+
+=== Divisibility enrichment for E(n) <= 18 (count=98 in [25000000,50000000]) ===
+  d=2: hits=65 (66.3265% vs unif 50%, enrichment=1.32653x)
+  d=3: hits=51 (52.0408% vs unif 33.3333%, enrichment=1.56122x)
+  d=4: hits=38 (38.7755% vs unif 25%, enrichment=1.55102x)
+  d=6: hits=41 (41.8367% vs unif 16.6667%, enrichment=2.5102x)
+  d=8: hits=29 (29.5918% vs unif 12.5%, enrichment=2.36735x)
+  d=12: hits=26 (26.5306% vs unif 8.33333%, enrichment=3.18367x)
+  d=24: hits=24 (24.4898% vs unif 4.16667%, enrichment=5.87755x)
+  d=60: hits=22 (22.449% vs unif 1.66667%, enrichment=13.4694x)
+  d=120: hits=20 (20.4082% vs unif 0.833333%, enrichment=24.4898x)
+  d=360: hits=10 (10.2041% vs unif 0.277778%, enrichment=36.7347x)
+  d=2520: hits=8 (8.16327% vs unif 0.0396825%, enrichment=205.714x)
+  d=360360: hits=0 (0% vs unif 0.0002775%, enrichment=0x)
+
+=== Divisibility enrichment for N(n) <= 5 (count=0 in [25000000,50000000]) ===
+  d=2: hits=0 (0% vs unif 50%, enrichment=0x)
+  d=3: hits=0 (0% vs unif 33.3333%, enrichment=0x)
+  d=4: hits=0 (0% vs unif 25%, enrichment=0x)
+  d=6: hits=0 (0% vs unif 16.6667%, enrichment=0x)
+  d=8: hits=0 (0% vs unif 12.5%, enrichment=0x)
+  d=12: hits=0 (0% vs unif 8.33333%, enrichment=0x)
+  d=24: hits=0 (0% vs unif 4.16667%, enrichment=0x)
+  d=60: hits=0 (0% vs unif 1.66667%, enrichment=0x)
+  d=120: hits=0 (0% vs unif 0.833333%, enrichment=0x)
+  d=360: hits=0 (0% vs unif 0.277778%, enrichment=0x)
+  d=2520: hits=0 (0% vs unif 0.0396825%, enrichment=0x)
+  d=360360: hits=0 (0% vs unif 0.0002775%, enrichment=0x)
+
+=== Progression averages in [25000000, 50000000] ===
+ALL: meanN=15.6325 meanE=120.043
+lcm(1..2)=2 (cnt=12500001): meanN=15.5751 (ratio=0.996328), meanE=119.564 (ratio=0.996011), minN=6, minE=12
+lcm(1..3)=6 (cnt=4166667): meanN=15.6817 (ratio=1.00315), meanE=117.977 (ratio=0.982786), minN=6, minE=12
+lcm(1..4)=12 (cnt=2083333): meanN=15.6495 (ratio=1.00109), meanE=116.108 (ratio=0.967222), minN=6, minE=12
+lcm(1..5)=60 (cnt=416667): meanN=16.0945 (ratio=1.02956), meanE=107.382 (ratio=0.894527), minN=6, minE=12
+lcm(1..7)=420 (cnt=59524): meanN=16.1831 (ratio=1.03522), meanE=89.2095 (ratio=0.743145), minN=6, minE=12
+lcm(1..8)=840 (cnt=29762): meanN=16.0218 (ratio=1.0249), meanE=81.314 (ratio=0.677373), minN=6, minE=12
+lcm(1..9)=2520 (cnt=9921): meanN=15.7664 (ratio=1.00856), meanE=68.9775 (ratio=0.574606), minN=7, minE=14
+lcm(1..11)=27720 (cnt=902): meanN=14.7661 (ratio=0.944574), meanE=57.7982 (ratio=0.481479), minN=8, minE=14
+lcm(1..13)=360360 (cnt=69): meanN=13.6232 (ratio=0.871465), meanE=49.9565 (ratio=0.416155), minN=9, minE=24
+lcm(1..16)=720720 (cnt=35): meanN=13.3143 (ratio=0.851705), meanE=48.7429 (ratio=0.406044), minN=9, minE=24
+lcm(1..17)=12252240 (cnt=2): meanN=9.5 (ratio=0.607708), meanE=49 (ratio=0.408186), minN=9, minE=46

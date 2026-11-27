@@ -1,0 +1,12 @@
+through 99 unresolved 0 certificates {'periodic': 6589, 'small exponent': 5000, 'switched': 53, 'switched prefix': 2751}
+through 199 unresolved 0 certificates {'periodic': 13221, 'small exponent': 10000, 'switched': 91, 'switched prefix': 4719}
+through 299 unresolved 0 certificates {'periodic': 19901, 'small exponent': 15000, 'switched': 146, 'switched prefix': 8383}
+through 399 unresolved 0 certificates {'periodic': 26716, 'small exponent': 20000, 'switched': 212, 'switched prefix': 11478}
+through 499 unresolved 0 certificates {'periodic': 33366, 'small exponent': 25000, 'switched': 256, 'switched prefix': 15442}
+through 599 unresolved 0 certificates {'periodic': 39985, 'small exponent': 30000, 'switched': 292, 'switched prefix': 19083}
+through 699 unresolved 0 certificates {'periodic': 46829, 'small exponent': 35000, 'switched': 332, 'switched prefix': 21990}
+through 799 unresolved 0 certificates {'periodic': 53478, 'small exponent': 40000, 'switched': 366, 'switched prefix': 26146}
+through 899 unresolved 0 certificates {'periodic': 60221, 'small exponent': 45000, 'switched': 406, 'switched prefix': 32368}
+through 999 unresolved 0 certificates {'periodic': 66735, 'small exponent': 50000, 'switched': 428, 'switched prefix': 35410}
+interval 1 999 closed stages {120: 236, 720: 219, 5040: 38, 55440: 7} remaining []
+certificates {'periodic': 66735, 'small exponent': 50000, 'switched': 428, 'switched prefix': 35410} sha256 732ea0b66922297e15dc34fef05ab0479a92b1c91a1a4816561ab3e302fb63ad

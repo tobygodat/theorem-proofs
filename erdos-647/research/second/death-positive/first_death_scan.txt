@@ -1,0 +1,118 @@
+[VERIFIED] Brute-force exact match on I=(2000, 4000] through D=100 (both first-death d and tie multiplicity W_d(n)).
+  d= 1 (1): alive_in=   1000000  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=   1000000
+  d= 2 (P): alive_in=   1000000  dead=   500000  ties=   0  lam=0.500000  d*lam=1.0000  alive_out=    500000
+  d= 3 (P): alive_in=    500000  dead=   333333  ties=   0  lam=0.666666  d*lam=2.0000  alive_out=    166667
+  d= 4 (Q): alive_in=    166667  dead=    83334  ties=   0  lam=0.500003  d*lam=2.0000  alive_out=     83333
+  d= 5 (P): alive_in=     83333  dead=    66666  ties=   0  lam=0.799995  d*lam=4.0000  alive_out=     16667
+  d= 6 (C): alive_in=     16667  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=     16667
+  d= 7 (P): alive_in=     16667  dead=    11905  ties=   0  lam=0.714286  d*lam=5.0000  alive_out=      4762
+  d= 8 (Q): alive_in=      4762  dead=     2381  ties=   0  lam=0.500000  d*lam=4.0000  alive_out=      2381
+  d= 9 (Q): alive_in=      2381  dead=     1587  ties=   0  lam=0.666527  d*lam=5.9987  alive_out=       794
+  d=10 (C): alive_in=       794  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=       794
+  d=11 (P): alive_in=       794  dead=      397  ties=   0  lam=0.500000  d*lam=5.5000  alive_out=       397
+  d=12 (C): alive_in=       397  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=       397
+  d=13 (P): alive_in=       397  dead=      191  ties=   0  lam=0.481108  d*lam=6.2544  alive_out=       206
+  d=14 (C): alive_in=       206  dead=       79  ties=   0  lam=0.383495  d*lam=5.3689  alive_out=       127
+  d=15 (C): alive_in=       127  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=       127
+  d=16 (Q): alive_in=       127  dead=       17  ties=   0  lam=0.133858  d*lam=2.1417  alive_out=       110
+  d=17 (P): alive_in=       110  dead=       41  ties=   0  lam=0.372727  d*lam=6.3364  alive_out=        69
+  d=18 (C): alive_in=        69  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=        69
+  d=19 (P): alive_in=        69  dead=       25  ties=   0  lam=0.362319  d*lam=6.8841  alive_out=        44
+  d=20 (C): alive_in=        44  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=        44
+  d=21 (C): alive_in=        44  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=        44
+  d=22 (C): alive_in=        44  dead=        2  ties=   0  lam=0.045455  d*lam=1.0000  alive_out=        42
+  d=23 (P): alive_in=        42  dead=        9  ties=   0  lam=0.214286  d*lam=4.9286  alive_out=        33
+  d=24 (C): alive_in=        33  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=        33
+  d=25 (Q): alive_in=        33  dead=        1  ties=   0  lam=0.030303  d*lam=0.7576  alive_out=        32
+  d=26 (C): alive_in=        32  dead=        8  ties=   0  lam=0.250000  d*lam=6.5000  alive_out=        24
+  d=27 (Q): alive_in=        24  dead=        1  ties=   0  lam=0.041667  d*lam=1.1250  alive_out=        23
+  d=28 (C): alive_in=        23  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=        23
+  d=29 (P): alive_in=        23  dead=        9  ties=   0  lam=0.391304  d*lam=11.3478  alive_out=        14
+  d=30 (C): alive_in=        14  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=        14
+  d=31 (P): alive_in=        14  dead=        3  ties=   0  lam=0.214286  d*lam=6.6429  alive_out=        11
+  d=32 (Q): alive_in=        11  dead=        1  ties=   0  lam=0.090909  d*lam=2.9091  alive_out=        10
+  d=33 (C): alive_in=        10  dead=        2  ties=   0  lam=0.200000  d*lam=6.6000  alive_out=         8
+  d=34 (C): alive_in=         8  dead=        1  ties=   0  lam=0.125000  d*lam=4.2500  alive_out=         7
+  d=35 (C): alive_in=         7  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=         7
+  d=36 (C): alive_in=         7  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=         7
+  d=37 (P): alive_in=         7  dead=        2  ties=   0  lam=0.285714  d*lam=10.5714  alive_out=         5
+  d=38 (C): alive_in=         5  dead=        2  ties=   0  lam=0.400000  d*lam=15.2000  alive_out=         3
+  d=39 (C): alive_in=         3  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=         3
+  d=40 (C): alive_in=         3  dead=        0  ties=   0  lam=0.000000  d*lam=0.0000  alive_out=         3
+
+=== SUMMARY for I = (1000000, 2000000], D = 1414 (sqrt(2X)=1414.2) ===
+Final survivors in I cap S^str(D): 0
+Total ties (W_d >= 2): 0 | max_tie_d = 0 | max W_d = 0
+For d>=3 deaths: odd-k = 205848, even-k = 294152, k=1 total = 185832 (at prime d: 185832), max_k = 18
+Sum of hazard lam_d for 16 <= d <= 1414 (log(D/16)=4.4816):
+  Primes (P):         sum(lam)=2.50730 (52.0%)
+  Prime powers (Q):   sum(lam)=0.29674 (6.2%)
+  Composites (C):     sum(lam)=2.02045 (41.9%)
+  TOTAL:              sum(lam)=4.82449 | sum(lam)/log(D/16) = 1.07651 (cf. 2*kappa = 1.48200)
+
+Dyadic d-buckets [2^j, 2^{j+1}):
+  d-range       alive_in  alive_out   dead_P   dead_Q   dead_C |   haz_P   haz_Q   haz_C haz_TOT |   ties  eff_2k
+  [    4,    7]     166667       4762    78571    83334        0 |  1.5143  0.5000  0.0000  2.0143 |      0  2.9060
+  [    8,   15]       4762        127      588     3968       79 |  0.9811  1.1665  0.3835  2.5311 |      0  3.6516
+  [   16,   31]        127         11       87       19       10 |  1.5549  0.2058  0.2955  2.0562 |      0  2.9665
+  [   32,   63]         11          0        4        1        6 |  0.9524  0.0909  1.7250  2.7683 |      0  3.9938
+  [   64,  127]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [  128,  255]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [  256,  511]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [  512, 1023]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [ 1024, 1414]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+Max first-death cutoff in I: d=58 at n=1081080 (sqrt(n)=1039.75, ratio d/sqrt(n)=0.0558)
+
+
+=== SUMMARY for I = (10000000, 20000000], D = 4472 (sqrt(2X)=4472.1) ===
+Final survivors in I cap S^str(D): 0
+Total ties (W_d >= 2): 0 | max_tie_d = 0 | max W_d = 0
+For d>=3 deaths: odd-k = 2058516, even-k = 2941484, k=1 total = 1858300 (at prime d: 1858300), max_k = 24
+Sum of hazard lam_d for 16 <= d <= 4472 (log(D/16)=5.6330):
+  Primes (P):         sum(lam)=2.81824 (39.1%)
+  Prime powers (Q):   sum(lam)=0.71971 (10.0%)
+  Composites (C):     sum(lam)=3.67207 (50.9%)
+  TOTAL:              sum(lam)=7.21003 | sum(lam)/log(D/16) = 1.27996 (cf. 2*kappa = 1.48200)
+
+Dyadic d-buckets [2^j, 2^{j+1}):
+  d-range       alive_in  alive_out   dead_P   dead_Q   dead_C |   haz_P   haz_Q   haz_C haz_TOT |   ties  eff_2k
+  [    4,    7]    1666667      47619   785714   833334        0 |  1.5143  0.5000  0.0000  2.0143 |      0  2.9060
+  [    8,   15]      47619       1277     5854    39683      805 |  0.9753  1.1667  0.3866  2.5286 |      0  3.6481
+  [   16,   31]       1277        106      812      222      137 |  1.4238  0.3316  0.3978  2.1532 |      0  3.1064
+  [   32,   63]        106          4       27       29       46 |  1.0611  0.3881  1.5243  2.9735 |      0  4.2899
+  [   64,  127]          4          0        1        0        3 |  0.3333  0.0000  1.7500  2.0833 |      0  3.0056
+  [  128,  255]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [  256,  511]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [  512, 1023]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [ 1024, 2047]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [ 2048, 4095]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [ 4096, 4472]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+Max first-death cutoff in I: d=85 at n=12972960 (sqrt(n)=3601.80, ratio d/sqrt(n)=0.0236)
+
+
+=== SUMMARY for I = (50000000, 100000000], D = 10000 (sqrt(2X)=10000.0) ===
+Final survivors in I cap S^str(D): 0
+Total ties (W_d >= 2): 0 | max_tie_d = 0 | max W_d = 0
+For d>=3 deaths: odd-k = 10292586, even-k = 14707414, k=1 total = 9291548 (at prime d: 9291548), max_k = 24
+Sum of hazard lam_d for 16 <= d <= 10000 (log(D/16)=6.4378):
+  Primes (P):         sum(lam)=3.21519 (38.1%)
+  Prime powers (Q):   sum(lam)=0.59519 (7.1%)
+  Composites (C):     sum(lam)=4.61915 (54.8%)
+  TOTAL:              sum(lam)=8.42953 | sum(lam)/log(D/16) = 1.30939 (cf. 2*kappa = 1.48200)
+
+Dyadic d-buckets [2^j, 2^{j+1}):
+  d-range       alive_in  alive_out   dead_P   dead_Q   dead_C |   haz_P   haz_Q   haz_C haz_TOT |   ties  eff_2k
+  [    4,    7]    8333333     238095  3928572  4166666        0 |  1.5143  0.5000  0.0000  2.0143 |      0  2.9060
+  [    8,   15]     238095       6383    29275   198413     4024 |  0.9755  1.1667  0.3867  2.5288 |      0  3.6483
+  [   16,   31]       6383        551     4154     1063      615 |  1.4485  0.3038  0.3634  2.1157 |      0  3.0523
+  [   32,   63]        551         23      146      122      260 |  1.0246  0.2479  1.6461  2.9186 |      0  4.2106
+  [   64,  127]         23          0        6        1       16 |  0.7421  0.0435  2.6097  3.3952 |      0  4.8983
+  [  128,  255]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [  256,  511]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [  512, 1023]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [ 1024, 2047]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [ 2048, 4095]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [ 4096, 8191]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+  [ 8192,10000]          0          0        0        0        0 |  0.0000  0.0000  0.0000  0.0000 |      0  0.0000
+Max first-death cutoff in I: d=95 at n=77772240 (sqrt(n)=8818.86, ratio d/sqrt(n)=0.0108)
+

@@ -1,0 +1,3 @@
+'Erdos647Mod.mod360360_of_cand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Residues.excludes_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Residues.distinct_classes' does not depend on any axioms

@@ -1,0 +1,2 @@
+'Erdos647Mod.mod360360_of_cand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Frontier.no_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+rows 143616 indices 248632989773 after_sieve 3463712 sieve_forms 13 oracle fermat2 counts_by_passing_prefix 2477955 701718 201644 58144 17100 5043 1460 470 116 41 12 7 1 1 0
+real 102.25
+user 88.70
+sys 3.47

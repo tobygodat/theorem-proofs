@@ -1,0 +1,72 @@
+{"i": 0, "ex": 16, "heads": [7], "allocated": [73], "rough_pool": 60, "M": 12116619955440, "arm": "prime", "n": 2162702814556981700923920, "other14": 35, "other_all_heads": 35}
+{"i": 0, "ex": 16, "heads": [7], "allocated": [73], "rough_pool": 60, "M": 12116619955440, "arm": "uniform", "n": 2162704054268952441767520, "other14": 32, "other_all_heads": 31}
+{"i": 1, "ex": 56, "heads": [7], "allocated": [43], "rough_pool": 42, "M": 145506524042880, "arm": "prime", "n": 2801949461545760797110840, "other14": 42, "other_all_heads": 42}
+{"i": 1, "ex": 56, "heads": [7], "allocated": [43], "rough_pool": 42, "M": 145506524042880, "arm": "uniform", "n": 2801949461545760797110840, "other14": 42, "other_all_heads": 42}
+{"i": 2, "ex": 120, "heads": [7], "allocated": [43], "rough_pool": 89, "M": 53413787306880, "arm": "prime", "n": 2008093532938689153517560, "other14": 42, "other_all_heads": 42}
+{"i": 2, "ex": 120, "heads": [7], "allocated": [43], "rough_pool": 89, "M": 53413787306880, "arm": "uniform", "n": 2008093668609708912992760, "other14": 33, "other_all_heads": 32}
+{"i": 3, "ex": 16, "heads": [7, 11], "allocated": [41, 79], "rough_pool": 36, "M": 919144409142960, "arm": "prime", "n": 2685043753421759933243040, "other14": 39, "other_all_heads": 39}
+{"i": 3, "ex": 16, "heads": [7, 11], "allocated": [41, 79], "rough_pool": 36, "M": 919144409142960, "arm": "uniform", "n": 2685012452878050978883200, "other14": 41, "other_all_heads": 39}
+{"i": 4, "ex": 56, "heads": [7, 11], "allocated": [71, 67], "rough_pool": 37, "M": 7539139767519360, "arm": "prime", "n": 2516710813557846462156600, "other14": 38, "other_all_heads": 38}
+{"i": 4, "ex": 56, "heads": [7, 11], "allocated": [71, 67], "rough_pool": 37, "M": 7539139767519360, "arm": "uniform", "n": 2516084424130262116131000, "other14": 41, "other_all_heads": 40}
+{"i": 5, "ex": 120, "heads": [7, 11], "allocated": [79, 97], "rough_pool": 23, "M": 17396489304754560, "arm": "prime", "n": 2934159781099990347024120, "other14": 43, "other_all_heads": 43}
+{"i": 5, "ex": 120, "heads": [7, 11], "allocated": [79, 97], "rough_pool": 23, "M": 17396489304754560, "arm": "uniform", "n": 2935706242016736503635320, "other14": 42, "other_all_heads": 40}
+{"i": 6, "ex": 16, "heads": [7, 11, 13], "allocated": [59, 43, 71], "rough_pool": 46, "M": 27968794378565040, "arm": "prime", "n": 2587248141525296115506640, "other14": 31, "other_all_heads": 31}
+{"i": 6, "ex": 16, "heads": [7, 11, 13], "allocated": [59, 43, 71], "rough_pool": 46, "M": 27968794378565040, "arm": "uniform", "n": 2587248141525296115506640, "other14": 31, "other_all_heads": 31}
+{"i": 7, "ex": 56, "heads": [7, 11, 13], "allocated": [61, 43, 41], "rough_pool": 27, "M": 327059987098965120, "arm": "prime", "n": 2147633900227887067596600, "other14": 37, "other_all_heads": 37}
+{"i": 7, "ex": 56, "heads": [7, 11, 13], "allocated": [61, 43, 41], "rough_pool": 27, "M": 327059987098965120, "arm": "uniform", "n": 2158304232306990804636600, "other14": 45, "other_all_heads": 43}
+{"i": 8, "ex": 120, "heads": [7, 11, 13], "allocated": [73, 47, 83], "rough_pool": 37, "M": 378135475569371520, "arm": "prime", "n": 2872432971189959543566200, "other14": 39, "other_all_heads": 39}
+{"i": 8, "ex": 120, "heads": [7, 11, 13], "allocated": [73, 47, 83], "rough_pool": 37, "M": 378135475569371520, "arm": "uniform", "n": 2907959555390653136613240, "other14": 42, "other_all_heads": 40}
+{"i": 9, "ex": 16, "heads": [7], "allocated": [73], "rough_pool": 61, "M": 12116619955440, "arm": "prime", "n": 2188554622004895867843120, "other14": 35, "other_all_heads": 35}
+{"i": 9, "ex": 16, "heads": [7], "allocated": [73], "rough_pool": 61, "M": 12116619955440, "arm": "uniform", "n": 2188554836044987380690720, "other14": 38, "other_all_heads": 37}
+{"i": 10, "ex": 56, "heads": [7], "allocated": [97], "rough_pool": 28, "M": 278377067928960, "arm": "prime", "n": 2865978860769003089630520, "other14": 39, "other_all_heads": 39}
+{"i": 10, "ex": 56, "heads": [7], "allocated": [97], "rough_pool": 28, "M": 278377067928960, "arm": "uniform", "n": 2865994671194576114913720, "other14": 37, "other_all_heads": 36}
+{"i": 11, "ex": 120, "heads": [7], "allocated": [59], "rough_pool": 54, "M": 93506253160320, "arm": "prime", "n": 2984213674786628130046200, "other14": 43, "other_all_heads": 43}
+{"i": 11, "ex": 120, "heads": [7], "allocated": [59], "rough_pool": 54, "M": 93506253160320, "arm": "uniform", "n": 2984219720433426210535800, "other14": 41, "other_all_heads": 40}
+{"i": 12, "ex": 16, "heads": [7, 11], "allocated": [67, 97], "rough_pool": 26, "M": 1287493939171440, "arm": "prime", "n": 2384430891406185387205440, "other14": 37, "other_all_heads": 37}
+{"i": 12, "ex": 16, "heads": [7, 11], "allocated": [67, 97], "rough_pool": 26, "M": 1287493939171440, "arm": "uniform", "n": 2384421875086129369611120, "other14": 38, "other_all_heads": 36}
+{"i": 13, "ex": 56, "heads": [7, 11], "allocated": [59, 97], "rough_pool": 28, "M": 17895075098060160, "arm": "prime", "n": 2274147348203749464646200, "other14": 40, "other_all_heads": 40}
+{"i": 13, "ex": 56, "heads": [7, 11], "allocated": [59, 97], "rough_pool": 28, "M": 17895075098060160, "arm": "uniform", "n": 2274147348203749464646200, "other14": 40, "other_all_heads": 40}
+{"i": 14, "ex": 120, "heads": [7, 11], "allocated": [79, 89], "rough_pool": 23, "M": 20178032624830080, "arm": "prime", "n": 2417992145913902837118840, "other14": 41, "other_all_heads": 41}
+{"i": 14, "ex": 120, "heads": [7, 11], "allocated": [79, 89], "rough_pool": 23, "M": 20178032624830080, "arm": "uniform", "n": 2417400404929147070192760, "other14": 39, "other_all_heads": 37}
+{"i": 15, "ex": 16, "heads": [7, 11, 13], "allocated": [89, 83, 41], "rough_pool": 15, "M": 128107919817717840, "arm": "prime", "n": 2731201835086072593685440, "other14": 37, "other_all_heads": 37}
+{"i": 15, "ex": 16, "heads": [7, 11, 13], "allocated": [89, 83, 41], "rough_pool": 15, "M": 128107919817717840, "arm": "uniform", "n": 2731003267810355131033440, "other14": 47, "other_all_heads": 44}
+{"i": 16, "ex": 56, "heads": [7, 11, 13], "allocated": [43, 59, 61], "rough_pool": 32, "M": 311555253942092160, "arm": "prime", "n": 2263920478001291140831800, "other14": 43, "other_all_heads": 43}
+{"i": 16, "ex": 56, "heads": [7, 11, 13], "allocated": [43, 59, 61], "rough_pool": 32, "M": 311555253942092160, "arm": "uniform", "n": 2282449915174243129955640, "other14": 52, "other_all_heads": 49}
+{"i": 17, "ex": 120, "heads": [7, 11, 13], "allocated": [53, 59, 67], "rough_pool": 38, "M": 385885143616452480, "arm": "prime", "n": 2252281282599052638493560, "other14": 38, "other_all_heads": 38}
+{"i": 17, "ex": 120, "heads": [7, 11, 13], "allocated": [53, 59, 67], "rough_pool": 38, "M": 385885143616452480, "arm": "uniform", "n": 2222177610775245947623800, "other14": 41, "other_all_heads": 39}
+{"i": 18, "ex": 16, "heads": [7], "allocated": [73], "rough_pool": 43, "M": 23842381202640, "arm": "prime", "n": 2145218355880997153636880, "other14": 42, "other_all_heads": 42}
+{"i": 18, "ex": 16, "heads": [7], "allocated": [73], "rough_pool": 43, "M": 23842381202640, "arm": "uniform", "n": 2145216383877647883282480, "other14": 40, "other_all_heads": 39}
+{"i": 19, "ex": 56, "heads": [7], "allocated": [59], "rough_pool": 59, "M": 78343076972160, "arm": "prime", "n": 2185972145935081554730680, "other14": 45, "other_all_heads": 45}
+{"i": 19, "ex": 56, "heads": [7], "allocated": [59], "rough_pool": 59, "M": 78343076972160, "arm": "uniform", "n": 2185965005041958619318840, "other14": 46, "other_all_heads": 45}
+{"i": 20, "ex": 120, "heads": [7], "allocated": [47], "rough_pool": 56, "M": 86567172531840, "arm": "prime", "n": 2737653672808908892878840, "other14": 41, "other_all_heads": 41}
+{"i": 20, "ex": 120, "heads": [7], "allocated": [47], "rough_pool": 56, "M": 86567172531840, "arm": "uniform", "n": 2737650984032530053928440, "other14": 38, "other_all_heads": 37}
+{"i": 21, "ex": 16, "heads": [7, 11], "allocated": [47, 71], "rough_pool": 38, "M": 661081285584720, "arm": "prime", "n": 2308118117428550584357200, "other14": 36, "other_all_heads": 36}
+{"i": 21, "ex": 16, "heads": [7, 11], "allocated": [47, 71], "rough_pool": 38, "M": 661081285584720, "arm": "uniform", "n": 2308084131239658673902000, "other14": 43, "other_all_heads": 41}
+{"i": 22, "ex": 56, "heads": [7, 11], "allocated": [79, 53], "rough_pool": 24, "M": 10940060284433280, "arm": "prime", "n": 2675984500741970033736120, "other14": 37, "other_all_heads": 37}
+{"i": 22, "ex": 56, "heads": [7, 11], "allocated": [79, 53], "rough_pool": 24, "M": 10940060284433280, "arm": "uniform", "n": 2676884823943137754947000, "other14": 47, "other_all_heads": 45}
+{"i": 23, "ex": 120, "heads": [7, 11], "allocated": [43, 83], "rough_pool": 40, "M": 12077041495559040, "arm": "prime", "n": 2831969568246197969149560, "other14": 42, "other_all_heads": 42}
+{"i": 23, "ex": 120, "heads": [7, 11], "allocated": [43, 83], "rough_pool": 40, "M": 12077041495559040, "arm": "uniform", "n": 2831509469196341656402680, "other14": 33, "other_all_heads": 32}
+{"i": 24, "ex": 16, "heads": [7, 11, 13], "allocated": [41, 67, 89], "rough_pool": 21, "M": 77232058416873360, "arm": "prime", "n": 2410175679274455525473040, "other14": 39, "other_all_heads": 39}
+{"i": 24, "ex": 16, "heads": [7, 11, 13], "allocated": [41, 67, 89], "rough_pool": 21, "M": 77232058416873360, "arm": "uniform", "n": 2399699073318148237315680, "other14": 50, "other_all_heads": 48}
+{"i": 25, "ex": 56, "heads": [7, 11, 13], "allocated": [53, 89, 67], "rough_pool": 32, "M": 636246573018376320, "arm": "prime", "n": 2642857212786815630806200, "other14": 37, "other_all_heads": 37}
+{"i": 25, "ex": 56, "heads": [7, 11, 13], "allocated": [53, 89, 67], "rough_pool": 32, "M": 636246573018376320, "arm": "uniform", "n": 2731278307778898443125560, "other14": 41, "other_all_heads": 38}
+{"i": 26, "ex": 120, "heads": [7, 11, 13], "allocated": [67, 41, 59], "rough_pool": 29, "M": 326283752412858240, "arm": "prime", "n": 2190322014042580199341560, "other14": 39, "other_all_heads": 39}
+{"i": 26, "ex": 120, "heads": [7, 11, 13], "allocated": [67, 41, 59], "rough_pool": 29, "M": 326283752412858240, "arm": "uniform", "n": 2199785547997562739734520, "other14": 44, "other_all_heads": 41}
+{"i": 27, "ex": 16, "heads": [7], "allocated": [59], "rough_pool": 52, "M": 12951879660720, "arm": "prime", "n": 2060905174057590076616400, "other14": 51, "other_all_heads": 51}
+{"i": 27, "ex": 16, "heads": [7], "allocated": [59], "rough_pool": 52, "M": 12951879660720, "arm": "uniform", "n": 2060905862981021109973920, "other14": 41, "other_all_heads": 40}
+{"i": 28, "ex": 56, "heads": [7], "allocated": [97], "rough_pool": 43, "M": 303306357594240, "arm": "prime", "n": 2469765364619105788555320, "other14": 42, "other_all_heads": 42}
+{"i": 28, "ex": 56, "heads": [7], "allocated": [97], "rough_pool": 43, "M": 303306357594240, "arm": "uniform", "n": 2469740648790638149126200, "other14": 42, "other_all_heads": 41}
+{"i": 29, "ex": 120, "heads": [7], "allocated": [53], "rough_pool": 59, "M": 106699073120640, "arm": "prime", "n": 2966390634666093153999480, "other14": 47, "other_all_heads": 47}
+{"i": 29, "ex": 120, "heads": [7], "allocated": [53], "rough_pool": 59, "M": 106699073120640, "arm": "uniform", "n": 2966381050421850092511480, "other14": 42, "other_all_heads": 41}
+{"i": 30, "ex": 16, "heads": [7, 11], "allocated": [47, 89], "rough_pool": 47, "M": 963059794416720, "arm": "prime", "n": 2876222347300645897554000, "other14": 49, "other_all_heads": 49}
+{"i": 30, "ex": 16, "heads": [7, 11], "allocated": [47, 89], "rough_pool": 47, "M": 963059794416720, "arm": "uniform", "n": 2876146334917192174677840, "other14": 35, "other_all_heads": 34}
+{"i": 31, "ex": 56, "heads": [7, 11], "allocated": [79, 41], "rough_pool": 39, "M": 5965767485758080, "arm": "prime", "n": 2748889726308650949144120, "other14": 39, "other_all_heads": 39}
+{"i": 31, "ex": 56, "heads": [7, 11], "allocated": [79, 41], "rough_pool": 39, "M": 5965767485758080, "arm": "uniform", "n": 2748700313190978130104120, "other14": 37, "other_all_heads": 36}
+{"i": 32, "ex": 120, "heads": [7, 11], "allocated": [53, 71], "rough_pool": 60, "M": 4674327479902080, "arm": "prime", "n": 2405042953559461760945400, "other14": 37, "other_all_heads": 37}
+{"i": 32, "ex": 120, "heads": [7, 11], "allocated": [53, 71], "rough_pool": 60, "M": 4674327479902080, "arm": "uniform", "n": 2405144176121039040487800, "other14": 56, "other_all_heads": 54}
+{"i": 33, "ex": 16, "heads": [7, 11, 13], "allocated": [83, 59, 43], "rough_pool": 37, "M": 41715477191147760, "arm": "prime", "n": 2273102636166019129071600, "other14": 44, "other_all_heads": 44}
+{"i": 33, "ex": 16, "heads": [7, 11, 13], "allocated": [83, 59, 43], "rough_pool": 37, "M": 41715477191147760, "arm": "uniform", "n": 2273773587901161549643440, "other14": 46, "other_all_heads": 44}
+{"i": 34, "ex": 56, "heads": [7, 11, 13], "allocated": [43, 97, 89], "rough_pool": 24, "M": 1128951966663480960, "arm": "prime", "n": 2355689687983813498557240, "other14": 45, "other_all_heads": 45}
+{"i": 34, "ex": 56, "heads": [7, 11, 13], "allocated": [43, 97, 89], "rough_pool": 24, "M": 1128951966663480960, "arm": "uniform", "n": 2425583104239949604790840, "other14": 44, "other_all_heads": 41}
+{"i": 35, "ex": 120, "heads": [7, 11, 13], "allocated": [89, 73, 67], "rough_pool": 37, "M": 540720190718547840, "arm": "prime", "n": 2619428928999239640923640, "other14": 34, "other_all_heads": 34}
+{"i": 35, "ex": 120, "heads": [7, 11, 13], "allocated": [89, 73, 67], "rough_pool": 37, "M": 540720190718547840, "arm": "uniform", "n": 2626384212812452321789560, "other14": 40, "other_all_heads": 37}

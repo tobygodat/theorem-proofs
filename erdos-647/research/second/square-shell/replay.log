@@ -1,0 +1,16 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+replaying SquareShell
+'Erdos647SquareShell.C_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.S_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.C_eq_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.adjacentCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.fixedLevelTies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.witness_of_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.correction_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.criterion44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.H2_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.H2_of_localCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.H2_of_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647SquareShell.H2_of_prefixCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'correction_survivors_fail' depends on axioms: [propext, Classical.choice, Quot.sound]

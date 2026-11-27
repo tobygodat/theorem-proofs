@@ -1,0 +1,25 @@
+progress 4199 20 12 0
+progress 4199 40 31 0
+progress 4199 60 37 14
+progress 4199 80 39 32
+progress 4199 100 35 56
+progress 4199 120 37 74
+progress 4199 140 35 96
+adaptive 4199 150 [249, 14, 293] uncovered 141 c7db8dde0f4eb8a0b816cbdcf3de6a1fb889b77fb76c7a7c9b1bd506e73c6800
+adaptive 5015 11 [200, 7, 62] uncovered 0 eb873029d1cb83f442ec64d77f41b9b495297cc688725057e272d2172b10af52
+progress 7709 20 15 0
+progress 7709 40 33 2
+progress 7709 60 31 24
+progress 7709 80 31 44
+progress 7709 100 31 64
+progress 7709 120 31 84
+progress 7709 140 31 104
+adaptive 7709 150 [245, 11, 98] uncovered 145 b92f4bdd9bb979319ade68cccd4cfbfa557832ed25892d0eed80a13415dba899
+progress 8075 20 36 0
+progress 8075 40 24 0
+progress 8075 60 39 0
+progress 8075 80 59 0
+progress 8075 100 55 24
+progress 8075 120 55 44
+progress 8075 140 55 64
+adaptive 8075 150 [330, 39, 1238] uncovered 129 ec0438e9397912b39a1c74a930bcd916f36b20b8fc4861cd6eaa6dc0ba50fba5

@@ -1,0 +1,125 @@
+{
+  "exact_transfers": {
+    "maximum_dilation_overlap": [
+      [
+        1,
+        2,
+        2144679348230445147521399
+      ],
+      [
+        2,
+        4,
+        1072339674115222573760699
+      ],
+      [
+        3,
+        6,
+        714893116076815049173799
+      ],
+      [
+        4,
+        8,
+        536169837057611286880349
+      ],
+      [
+        5,
+        10,
+        428935869646089029504279
+      ],
+      [
+        6,
+        12,
+        357446558038407524586899
+      ],
+      [
+        8,
+        16,
+        134042459264402821720087
+      ],
+      [
+        9,
+        18,
+        238297705358938349724599
+      ],
+      [
+        10,
+        20,
+        214467934823044514752139
+      ],
+      [
+        12,
+        24,
+        178723279019203762293449
+      ]
+    ],
+    "translated_source": 1878698017458105296052600,
+    "translated_target": 2504930689944140394376440,
+    "certified_translated_overlap": [
+      {
+        "source_shift": 270273,
+        "source_multiplier": 3,
+        "destination_shift": 4,
+        "destination_multiplier": 4,
+        "prime": 626232672486035098594109
+      },
+      {
+        "source_shift": 270276,
+        "source_multiplier": 12,
+        "destination_shift": 8,
+        "destination_multiplier": 16,
+        "prime": 156558168121508774648527
+      },
+      {
+        "source_shift": 270285,
+        "source_multiplier": 15,
+        "destination_shift": 20,
+        "destination_multiplier": 20,
+        "prime": 125246534497207019718821
+      },
+      {
+        "source_shift": 270288,
+        "source_multiplier": 72,
+        "destination_shift": 24,
+        "destination_multiplier": 96,
+        "prime": 26093028020251462441421
+      }
+    ]
+  },
+  "graph": {
+    "complete_component_depth_sizes": [
+      1,
+      16,
+      9,
+      1
+    ],
+    "scores": {
+      "2": 8,
+      "3": 9,
+      "4": 5,
+      "5": 1,
+      "6": 2,
+      "10": 1,
+      "14": 1
+    }
+  },
+  "unrestricted": {
+    "depth_sizes": [
+      1,
+      41,
+      13,
+      4
+    ],
+    "total": 59,
+    "minimum": 7773307674165878464620,
+    "maximum": 12592758432148723112684400
+  },
+  "lattice": {
+    "rough_core": 293775800233026397,
+    "exclusive_lower": 10000000000000000000000,
+    "inclusive_upper": 10000000000000000000000000,
+    "examined": 364,
+    "passing_12": [
+      77733076741658784646200
+    ]
+  }
+}

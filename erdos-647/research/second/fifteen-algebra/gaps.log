@@ -1,0 +1,8 @@
+n divisible by 2677114440 least nontwin half-gaps {7: 89, 14: 89, 15: 67, 30: 67, 21: 89, 42: 89}
+0.00 quantile of maximum required half-gap: 1585
+0.25 quantile of maximum required half-gap: 8193
+0.50 quantile of maximum required half-gap: 8193
+0.75 quantile of maximum required half-gap: 8193
+1.00 quantile of maximum required half-gap: 8193
+residues with lower bound above 8192 : 1684
+smallest lower bound multiplicity: 4

@@ -1,0 +1,28 @@
+=== 1. SANITY CHECK ON n* ===
+n*: N_tot=22 N_bulk=12 K14_pass=4/14 E_max=64 max_fail_k=252
+
+=== 2. TRANSFORM A: PRIME SCALING n' = p * n* (p in [17, 500]) ===
+  p= 17: N_tot=44 N_bulk=31 K14= 1/14 E= 736 max_k=1056
+  p= 19: N_tot=42 N_bulk=30 K14= 2/14 E= 302 max_k=624
+  p= 23: N_tot=48 N_bulk=34 K14= 0/14 E= 744 max_k=792
+  p= 29: N_tot=49 N_bulk=38 K14= 3/14 E= 490 max_k=660
+  p= 31: N_tot=47 N_bulk=34 K14= 1/14 E= 344 max_k=828
+  p= 37: N_tot=43 N_bulk=30 K14= 1/14 E= 468 max_k=480
+  p= 41: N_tot=43 N_bulk=31 K14= 2/14 E= 684 max_k=726
+  p= 43: N_tot=48 N_bulk=35 K14= 1/14 E= 400 max_k=630
+  p= 47: N_tot=50 N_bulk=37 K14= 1/14 E=1040 max_k=720
+  p= 53: N_tot=43 N_bulk=32 K14= 3/14 E= 498 max_k=735
+  p= 59: N_tot=44 N_bulk=34 K14= 4/14 E= 442 max_k=945
+  p= 61: N_tot=52 N_bulk=41 K14= 3/14 E= 766 max_k=672
+  p= 79: N_tot=41 N_bulk=28 K14= 1/14 E= 351 max_k=1440
+  p=101: N_tot=36 N_bulk=26 K14= 4/14 E= 324 max_k=252
+Transform A summary (p in [17, 500], 89 primes): mean N_tot=46.5393, best N_tot=36 at p=101
+
+=== 3. BASE LATTICE COMPARISON (100 samples each, exact up to K=1500) ===
+  16-br safe31 (2^6, n~2e20)   | meanN=38.24 meanBulk=26.03 meanK14=1.79 meanE=491.91 | minN=30 minBulk=18 maxK14=6/14
+  16-br safe37 (2^6, n~2e22)   | meanN=42.01 meanBulk=29.78 meanK14=1.77 meanE=669.93 | minN=31 minBulk=18 maxK14=5/14
+  16-br safe41 (2^6, n~2e22)   | meanN=42.34 meanBulk=30.31 meanK14=1.97 meanE=630.63 | minN=33 minBulk=20 maxK14=6/14
+  16-br safe43 (2^6, n~2e22)   | meanN=45.00 meanBulk=32.78 meanK14=1.78 meanE=630.99 | minN=33 minBulk=19 maxK14=5/14
+  16-br safe47 (2^6, n~2e22)   | meanN=48.13 meanBulk=35.80 meanK14=1.67 meanE=805.29 | minN=32 minBulk=23 maxK14=5/14
+  16-br safe53 (2^6, n~3e24)   | meanN=49.93 meanBulk=37.79 meanK14=1.86 meanE=869.65 | minN=38 minBulk=27 maxK14=6/14
+  120-br lift37 (n~2e22)       | meanN=46.57 meanBulk=34.21 meanK14=1.64 meanE=876.63 | minN=39 minBulk=27 maxK14=5/14

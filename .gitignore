@@ -1,0 +1,22 @@
+# OS & editors
+.DS_Store
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Lean 4 build artifacts
+.build/
+.lake/
+*.olean
+*.ilean
+*.trace
+
+# Large numerical dumps & compiled binaries
+*.npz
+*.npy
+*.o
+*.out

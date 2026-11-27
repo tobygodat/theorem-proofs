@@ -1,0 +1,26 @@
+thin odd prime block
+primes [19913, 19919, 19927, 19937, 19949, 19961, 19963, 19973, 19979, 19991, 19993, 19997, 20011] rank 3 moduli 286 X 64105658090648
+model marginal 3.593836864e-11 actual marginals 3.569107733e-11 3.569107733e-11
+model joint 5.420371654e-22 actual joint 0
+compatible ordered CRT pairs 34320 least simultaneous location 1159709111896358889936
+base-progression construction
+Q 360360 X 100811430720 labels 6 vertices 136 colors 13 chosen 16
+model marginal factorial mass 0.0008603672467 actual marginal counts [242, 241, 238, 241, 244, 242] denominator 279752
+model mixed factorial mass 5.896119182e-07 actual mixed factorial mass 0
+locations for a narrow band of primes, rank one
+primes 65 shifts 20000 X 8000000 occupied intervals 9
+at least one hit, model 0.7312169866 actual 257736 / 8000000 = 0.032217
+explicit locations avoiding every one of 250000 shifts 2000000 model no-hit probability 7.485042832e-09
+four distinct small primes at four distinct shifts
+primes 21 labels 6 rank 4 X 50000
+model mass 0.004985896423 actual signed sum 252 / 50000
+main-term weight with no location through 2X 0.9261809768
+relative signed first moment 1.010851324 relative absolute discrepancy 1.936844891 relative second moment 36.08207255
+ordered prime and shift blocks
+block prime counts [5, 4, 6, 6] shift sizes [3, 3, 3, 3] X 800000 ordered moduli 720
+model mass 0.0001357968416 direct and CRT counts 138 / 800000
+main-term weight with no location through 2X 0.8012689864
+relative signed first moment 1.270279912 relative absolute discrepancy 2.019045719 relative second moment 15.176163
+ordered blocks in the square interval
+D 10000 locations 100000000 through 100020000 positive moduli 24
+joint count 48 model expected count 43.45716206 relative signed first moment 1.104536001

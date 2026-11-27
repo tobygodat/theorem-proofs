@@ -1,0 +1,10 @@
+Jump cap 4 — direct reachability matches all 25 separating triples among 26235 tested.
+Jump cap 5 — direct reachability matches all 14 separating triples among 26235 tested.
+Jump cap 8 — direct reachability matches all 8 separating triples among 26235 tested.
+Jump cap inf — direct reachability matches all 8 separating triples among 26235 tested.
+Unrestricted cuts beyond prefix 12 through vertex 55: [((10, 11, 12), 13), ((10, 12, 13), 14), ((12, 13, 14), 15), ((12, 14, 15), 16), ((16, 18, 19), 20), ((18, 20, 21), 22), ((24, 25, 26), 27), ((36, 38, 39), 40)]
+Sources before 40 reaching 40: [36, 38, 39]
+G(35), G(36), G(37), E(36): 39 45 39 3
+Keeping long jumps only at strict records preserves all of the unrestricted three-vertex cuts.
+Verified four disjoint paths using long jumps only at strict records.
+Start, first arrival at or above one million, number of edges: [(40, 1000000, 208351), (36, 1000062, 209443), (39, 1000054, 205060), (38, 1000006, 208871)]

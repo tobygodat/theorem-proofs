@@ -1,0 +1,120 @@
+{
+  "n": 5640244677431224654591717920,
+  "D": 75101562416711,
+  "critical_band_floor": 683,
+  "certified_primes_above_2": 1619,
+  "fourteen_prime_cofactors": {
+    "1": {
+      "fixed_factor": 1,
+      "prime_cofactor": 5640244677431224654591717919,
+      "tau": 2
+    },
+    "2": {
+      "fixed_factor": 2,
+      "prime_cofactor": 2820122338715612327295858959,
+      "tau": 4
+    },
+    "3": {
+      "fixed_factor": 3,
+      "prime_cofactor": 1880081559143741551530572639,
+      "tau": 4
+    },
+    "4": {
+      "fixed_factor": 4,
+      "prime_cofactor": 1410061169357806163647929479,
+      "tau": 6
+    },
+    "5": {
+      "fixed_factor": 5,
+      "prime_cofactor": 1128048935486244930918343583,
+      "tau": 4
+    },
+    "6": {
+      "fixed_factor": 6,
+      "prime_cofactor": 940040779571870775765286319,
+      "tau": 8
+    },
+    "8": {
+      "fixed_factor": 8,
+      "prime_cofactor": 705030584678903081823964739,
+      "tau": 8
+    },
+    "9": {
+      "fixed_factor": 9,
+      "prime_cofactor": 626693853047913850510190879,
+      "tau": 6
+    },
+    "10": {
+      "fixed_factor": 10,
+      "prime_cofactor": 564024467743122465459171791,
+      "tau": 8
+    },
+    "12": {
+      "fixed_factor": 12,
+      "prime_cofactor": 470020389785935387882643159,
+      "tau": 12
+    },
+    "16": {
+      "fixed_factor": 16,
+      "prime_cofactor": 352515292339451540911982369,
+      "tau": 10
+    },
+    "18": {
+      "fixed_factor": 18,
+      "prime_cofactor": 313346926523956925255095439,
+      "tau": 12
+    },
+    "20": {
+      "fixed_factor": 100,
+      "prime_cofactor": 56402446774312246545917179,
+      "tau": 18
+    },
+    "24": {
+      "fixed_factor": 24,
+      "prime_cofactor": 235010194892967693941321579,
+      "tau": 16
+    }
+  },
+  "five_rows": [
+    {
+      "k": 693,
+      "least_prime_cutoff": 21927443,
+      "B_before": 304,
+      "B_at": 384,
+      "tau": 768
+    },
+    {
+      "k": 828,
+      "least_prime_cutoff": 89119,
+      "B_before": 406,
+      "B_at": 576,
+      "tau": 1152
+    },
+    {
+      "k": 864,
+      "least_prime_cutoff": 703367693683,
+      "B_before": 426,
+      "B_at": 448,
+      "tau": 896
+    },
+    {
+      "k": 1056,
+      "least_prime_cutoff": 45863879,
+      "B_before": 493,
+      "B_at": 640,
+      "tau": 1280
+    },
+    {
+      "k": 1064,
+      "least_prime_cutoff": 15426989,
+      "B_before": 451,
+      "B_at": 576,
+      "tau": 1152
+    }
+  ],
+  "five_row_minimum_modulus_lower_bound": 972506841314529335587516694607933651341,
+  "failures_in_closed_scan_1_to_1440": 57,
+  "failures_in_critical_band": 5,
+  "rows_requiring_a_prime_above_1440": 50,
+  "modulus_lower_bound_for_these_rows": 550597532601359313125279249707107816040083676886470005585992678480741333964128415243650332618583262976880197836002865465897833404629987665785829094710830976164370983436687968461633230366449569265316195246678316917249996982941733043596151745431158263572708638457322602229857417626405146978726445316213693442404156416781977649
+}

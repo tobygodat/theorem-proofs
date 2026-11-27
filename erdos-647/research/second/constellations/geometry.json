@@ -1,0 +1,333 @@
+{
+  "profiles_in_superset": {
+    "16": 100,
+    "56": 180,
+    "120": 220
+  },
+  "maximum_determinant": 5641152,
+  "attaining_triple": [
+    [
+      1,
+      1
+    ],
+    [
+      24,
+      96
+    ],
+    [
+      120,
+      245760
+    ]
+  ],
+  "maximum_non_diagonal_collinearity": 3,
+  "non_diagonal_triple_lines": [
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        -25,
+        -144
+      ],
+      "pairs_k_d": [
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          81
+        ],
+        [
+          16,
+          256
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        -21,
+        -80
+      ],
+      "pairs_k_d": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          25
+        ],
+        [
+          16,
+          256
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        -19,
+        -360
+      ],
+      "pairs_k_d": [
+        [
+          20,
+          20
+        ],
+        [
+          24,
+          96
+        ],
+        [
+          120,
+          1920
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        -17,
+        -144
+      ],
+      "pairs_k_d": [
+        [
+          9,
+          9
+        ],
+        [
+          16,
+          128
+        ],
+        [
+          18,
+          162
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        -17,
+        -120
+      ],
+      "pairs_k_d": [
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          120,
+          1920
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        -9,
+        -80
+      ],
+      "pairs_k_d": [
+        [
+          10,
+          10
+        ],
+        [
+          16,
+          64
+        ],
+        [
+          20,
+          100
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        -7,
+        -72
+      ],
+      "pairs_k_d": [
+        [
+          12,
+          12
+        ],
+        [
+          18,
+          54
+        ],
+        [
+          24,
+          96
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        -5,
+        -24
+      ],
+      "pairs_k_d": [
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          24,
+          96
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        3,
+        40
+      ],
+      "pairs_k_d": [
+        [
+          5,
+          25
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        3,
+        80
+      ],
+      "pairs_k_d": [
+        [
+          10,
+          50
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          20,
+          20
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        5,
+        144
+      ],
+      "pairs_k_d": [
+        [
+          16,
+          64
+        ],
+        [
+          18,
+          54
+        ],
+        [
+          24,
+          24
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        1,
+        7,
+        144
+      ],
+      "pairs_k_d": [
+        [
+          9,
+          81
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          18,
+          18
+        ]
+      ]
+    },
+    {
+      "a_d_plus_b_k_equals_c": [
+        5,
+        -23,
+        -72
+      ],
+      "pairs_k_d": [
+        [
+          4,
+          4
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          24,
+          96
+        ]
+      ]
+    }
+  ],
+  "maximum_difference_gcd_of_four_normal_shifts": 6,
+  "integral_intercepts_allowing_two_for_large_modulus": [
+    -5,
+    -3,
+    -2,
+    -1,
+    1,
+    3,
+    5,
+    19
+  ],
+  "minimum_ratio_of_distinct_denominators": "25/24",
+  "possible_dyadic_column_counts": {
+    "16": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "56": [
+      7,
+      8,
+      9
+    ],
+    "120": [
+      7,
+      8,
+      9
+    ]
+  },
+  "max_entries_in_one_dyadic_column": {
+    "16": 5,
+    "56": 3,
+    "120": 3
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "unrestricted_maps_sharing_two": 50,
+  "pure_maps": 48,
+  "unique_translation_pair": {
+    "(9, 16, 72)": [
+      [
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      [
+        [
+          24,
+          96
+        ],
+        [
+          18,
+          54
+        ]
+      ]
+    ],
+    "(16, 9, -72)": [
+      [
+        [
+          9,
+          9
+        ],
+        [
+          8,
+          16
+        ]
+      ],
+      [
+        [
+          18,
+          54
+        ],
+        [
+          24,
+          96
+        ]
+      ]
+    ]
+  },
+  "safe_source_size_for_equal_slopes": 21743271936000,
+  "two_step_images_between_admissible_classes": 275,
+  "largest_two_step_ratio_height": 144,
+  "two_step_nonzero_translations": 0,
+  "ord_45045_of_2": 60,
+  "ord_80080_of_3": 60
+}

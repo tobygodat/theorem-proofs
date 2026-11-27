@@ -1,0 +1,108 @@
+=== TEST 1: GENUINE Y-ROUGH SIZE-CONSTRAINED MODEL vs ACTUAL ARITHMETIC (M | n) ===
+
+Config y=3, K=60, M=5184, X=40000000, W=5.000000 (multiples=7665)
+  Sandwich [F_cap/(V*W), F_cup/(V*W)] = [2.235882, 22.208418]
+  Model M_size E[N_K] = 12.470670, Var[N_K] = 5.077972
+  ACTUAL arith E[N_K] = 12.486661, Var[N_K] = 4.711370  (ratio Var_arith/Var_size = 0.927805)
+  Net off-diag cov (Var_arith - sum A_k(1-A_k)): -0.325904
+  Marginal match: max|A_k - q_k| = 0.012174, sum|A_k - q_k| = 0.192434
+  Q_cap E[log tau] / log(V*L) = 1.085205  (asymptotic 2*log 2 = 1.386294)
+  Lower tail P(N_K <= m)  [Actual vs M_size]:
+    m= 5: actual= 0.000000  model= 0.000612  ratio=0.000000
+    m= 6: actual= 0.001056  model= 0.002995  ratio=0.352633
+    m= 7: actual= 0.002636  model= 0.011542  ratio=0.228397
+    m= 8: actual= 0.021533  model= 0.035735  ratio=0.602579
+    m= 9: actual= 0.089216  model= 0.090369  ratio=0.987237
+    m=10: actual= 0.193117  model= 0.189576  ratio=1.018678
+    m=11: actual= 0.332537  model= 0.335377  ratio=0.991532
+    m=12: actual= 0.503569  model= 0.509830  ratio=0.987719
+    m=13: actual= 0.677187  model= 0.680756  ratio=0.994757
+    m=14: actual= 0.826270  model= 0.818695  ratio=1.009253
+
+Config y=3, K=120, M=31104, X=40000000, W=4.500000 (multiples=1272)
+  Sandwich [F_cap/(V*W), F_cup/(V*W)] = [0.000000, 26.799790]
+  Model M_size E[N_K] = 13.322695, Var[N_K] = 5.715002
+  ACTUAL arith E[N_K] = 13.219539, Var[N_K] = 5.579305  (ratio Var_arith/Var_size = 0.976256)
+  Net off-diag cov (Var_arith - sum A_k(1-A_k)): -0.076521
+  Marginal match: max|A_k - q_k| = 0.044889, sum|A_k - q_k| = 0.532478
+  Q_cap E[log tau] / log(V*L) = nan  (asymptotic 2*log 2 = 1.386294)
+  Lower tail P(N_K <= m)  [Actual vs M_size]:
+    m= 5: actual= 0.000000  model= 0.000260  ratio=0.000000
+    m= 6: actual= 0.000000  model= 0.001352  ratio=0.000000
+    m= 7: actual= 0.000000  model= 0.005576  ratio=0.000000
+    m= 8: actual= 0.012489  model= 0.018569  ratio=0.672561
+    m= 9: actual= 0.036885  model= 0.050774  ratio=0.726453
+    m=10: actual= 0.132668  model= 0.115697  ratio=1.146684
+    m=11: actual= 0.277347  model= 0.223013  ratio=1.243639
+    m=12: actual= 0.401489  model= 0.369542  ratio=1.086450
+    m=13: actual= 0.540348  model= 0.535972  ratio=1.008164
+    m=14: actual= 0.684604  model= 0.694310  ratio=0.986021
+    m=15: actual= 0.829201  model= 0.821338  ratio=1.009574
+
+Config y=5, K=15, M=10800, X=40000000, W=4.500000 (multiples=3662)
+  Sandwich [F_cap/(V*W), F_cup/(V*W)] = [3.083843, 12.313553]
+  Model M_size E[N_K] = 7.688269, Var[N_K] = 2.391845
+  ACTUAL arith E[N_K] = 7.640762, Var[N_K] = 1.884972  (ratio Var_arith/Var_size = 0.788083)
+  Net off-diag cov (Var_arith - sum A_k(1-A_k)): -0.528851
+  Marginal match: max|A_k - q_k| = 0.022561, sum|A_k - q_k| = 0.082552
+  Q_cap E[log tau] / log(V*L) = 1.145177  (asymptotic 2*log 2 = 1.386294)
+  Lower tail P(N_K <= m)  [Actual vs M_size]:
+    m= 2: actual= 0.000000  model= 0.000561  ratio=0.000000
+    m= 3: actual= 0.000000  model= 0.004274  ratio=0.000000
+    m= 4: actual= 0.009287  model= 0.021931  ratio=0.423447
+    m= 5: actual= 0.054359  model= 0.080161  ratio=0.678119
+    m= 6: actual= 0.199397  model= 0.215874  ratio=0.923671
+    m= 7: actual= 0.470163  model= 0.439166  ratio=1.070583
+    m= 8: actual= 0.727143  model= 0.693406  ratio=1.048654
+    m= 9: actual= 0.914744  model= 0.885303  ratio=1.033254
+
+Config y=5, K=24, M=21600, X=40000000, W=4.000000 (multiples=1818)
+  Sandwich [F_cap/(V*W), F_cup/(V*W)] = [2.211035, 19.167435]
+  Model M_size E[N_K] = 10.670462, Var[N_K] = 3.332899
+  ACTUAL arith E[N_K] = 10.688021, Var[N_K] = 2.541746  (ratio Var_arith/Var_size = 0.762623)
+  Net off-diag cov (Var_arith - sum A_k(1-A_k)): -0.806390
+  Marginal match: max|A_k - q_k| = 0.018218, sum|A_k - q_k| = 0.156323
+  Q_cap E[log tau] / log(V*L) = 1.145589  (asymptotic 2*log 2 = 1.386294)
+  Lower tail P(N_K <= m)  [Actual vs M_size]:
+    m= 4: actual= 0.000000  model= 0.000530  ratio=0.000000
+    m= 5: actual= 0.000000  model= 0.002991  ratio=0.000000
+    m= 6: actual= 0.000826  model= 0.012906  ratio=0.064033
+    m= 7: actual= 0.022598  model= 0.043625  ratio=0.518011
+    m= 8: actual= 0.077533  model= 0.117414  ratio=0.660340
+    m= 9: actual= 0.247112  model= 0.254946  ratio=0.969274
+    m=10: actual= 0.445823  model= 0.452603  ratio=0.985019
+    m=11: actual= 0.681538  model= 0.668617  ratio=1.019324
+    m=12: actual= 0.876124  model= 0.844078  ratio=1.037966
+
+Config y=5, K=48, M=648000, X=40000000, W=3.000000 (multiples=58)
+  Sandwich [F_cap/(V*W), F_cup/(V*W)] = [0.000000, 29.613791]
+  Model M_size E[N_K] = 12.753029, Var[N_K] = 4.798975
+  ACTUAL arith E[N_K] = 13.338893, Var[N_K] = 3.780600  (ratio Var_arith/Var_size = 0.787793)
+  Net off-diag cov (Var_arith - sum A_k(1-A_k)): -0.815552
+  Marginal match: max|A_k - q_k| = 0.140244, sum|A_k - q_k| = 1.664333
+  Q_cap E[log tau] / log(V*L) = nan  (asymptotic 2*log 2 = 1.386294)
+  Lower tail P(N_K <= m)  [Actual vs M_size]:
+    m= 5: actual= 0.000000  model= 0.000374  ratio=0.000000
+    m= 6: actual= 0.000000  model= 0.001897  ratio=0.000000
+    m= 7: actual= 0.000000  model= 0.007653  ratio=0.000000
+    m= 8: actual= 0.000000  model= 0.025006  ratio=0.000000
+    m= 9: actual= 0.049899  model= 0.067134  ratio=0.743270
+    m=10: actual= 0.087352  model= 0.149955  ratio=0.582525
+    m=11: actual= 0.113168  model= 0.282169  ratio=0.401064
+    m=12: actual= 0.328177  model= 0.453719  ratio=0.723306
+    m=13: actual= 0.566328  model= 0.634588  ratio=0.892435
+    m=14: actual= 0.707154  model= 0.789436  ratio=0.895772
+
+=== TEST 2: ACTUAL INTEGERS WITH M | n AND n - 1 PRIME (THEOREM B CHECK) ===
+y=3, K=60, M=5184 on (2e7, 4e7]: all=3858 (p1=671)
+  Tail failure rate (k>K): all=0.828927, conditioned on n-1 prime=0.806259
+  Mean N_{2..K}:           all=13.299378, conditioned on n-1 prime=13.460507
+y=3, K=120, M=31104 on (2e7, 4e7]: all=643 (p1=113)
+  Tail failure rate (k>K): all=0.262830, conditioned on n-1 prime=0.203540
+  Mean N_{2..K}:           all=14.321928, conditioned on n-1 prime=14.389381
+y=5, K=15, M=10800 on (2e7, 4e7]: all=1852 (p1=400)
+  Tail failure rate (k>K): all=1.000000, conditioned on n-1 prime=1.000000
+  Mean N_{2..K}:           all=7.403348, conditioned on n-1 prime=7.490000
+y=5, K=24, M=21600 on (2e7, 4e7]: all=926 (p1=197)
+  Tail failure rate (k>K): all=0.996760, conditioned on n-1 prime=0.989848
+  Mean N_{2..K}:           all=10.520518, conditioned on n-1 prime=10.644670

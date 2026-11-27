@@ -1,0 +1,18 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+=== Compiling CubicThue.lean ===
+'Erdos647CubicThue.no_sol_1_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.only_sol_1_6_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_sol_3_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_sol_7_12_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_sol_5_12_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_sol_5_14_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_cubes_7_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_cubes_15_60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_cubes_7_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_cubes_21_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_cubes_21_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_cubes_15_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.no_cubes_15_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647CubicThue.five_sqrt_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Kernel-checking CubicThue ===
+replaying CubicThue

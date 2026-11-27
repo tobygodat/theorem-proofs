@@ -1,0 +1,69 @@
+{
+  "sequences": {
+    "A101767": {
+      "file_sha256": "61c579286b7f7e54b795bcf55e9f13179c0320a610eba59c5f927a06c0b31b66",
+      "rows": 10000,
+      "distinct_supplied_terms": 59979,
+      "distinct_target_superset": 3969,
+      "above_1e22": 0,
+      "largest_target": 6360823397368440,
+      "most_supplied_slots": 7
+    },
+    "A101768": {
+      "file_sha256": "b4ed2136c8bd0dfac741136d2c9bf155c0b52bc5d97aeecb7cf178facdc0ce1b",
+      "rows": 22,
+      "distinct_supplied_terms": 154,
+      "distinct_target_superset": 8,
+      "above_1e22": 0,
+      "largest_target": 1458016560,
+      "most_supplied_slots": 5
+    },
+    "A101769": {
+      "file_sha256": "d7b5481eb816ca80d4195a71d2d23af77bf490a5352e3818970e54a071c83c4e",
+      "rows": 250,
+      "distinct_supplied_terms": 2000,
+      "distinct_target_superset": 381,
+      "above_1e22": 0,
+      "largest_target": 2757854508809400,
+      "most_supplied_slots": 6
+    },
+    "A101770": {
+      "file_sha256": "34ce4093b8df3eb1362d57808209ca3568210d39785926be0ef1ad5521c5ce3e",
+      "rows": 100,
+      "distinct_supplied_terms": 900,
+      "distinct_target_superset": 313,
+      "above_1e22": 0,
+      "largest_target": 10720290838977720,
+      "most_supplied_slots": 6
+    },
+    "A124492": {
+      "file_sha256": "ceb64c29bfb56176840b3e2b68c3eb85b9830142c56a37f0f0dd5e7e1dd3b377",
+      "rows": 14,
+      "distinct_supplied_terms": 90,
+      "distinct_target_superset": 162,
+      "above_1e22": 0,
+      "largest_target": 6108013756316052060480,
+      "most_supplied_slots": 7
+    },
+    "A348307": {
+      "file_sha256": "2d5716db06fdcb36d59c04706c2b4083d572ea5a60f94b98fdf5c49028ca8330",
+      "rows": 35,
+      "distinct_supplied_terms": 175,
+      "distinct_target_superset": 20,
+      "above_1e22": 0,
+      "largest_target": 7882875000,
+      "most_supplied_slots": 4
+    },
+    "A348348": {
+      "file_sha256": "b2fff53826202a25b9671c72c5ff9fc797b8f235f457340e8837884da60cec86",
+      "rows": 7,
+      "distinct_supplied_terms": 51,
+      "distinct_target_superset": 20,
+      "above_1e22": 0,
+      "largest_target": 277491622577610561120,
+      "most_supplied_slots": 5
+    }
+  },
+  "distinct_targets": 4651,
+  "above_1e22": 0
+}

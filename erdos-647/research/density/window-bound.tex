@@ -1,0 +1,118 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1.04in,right=1.04in,top=.91in,bottom=.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,urlcolor=blue!55!black,linkcolor=black]{hyperref}
+\newcommand{\C}{\mathcal C}
+\newcommand{\Pset}{\mathcal P}
+\newcommand{\E}{\mathbb E}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.45em}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\raggedbottom
+\begin{document}
+{\Large\bfseries A counting bound for the Erd\H{o}s--Selfridge divisor problem}\par
+{\small Research note \hfill 27 November 2026}
+
+Let $\tau(m)$ count the positive divisors of $m$. Erd\H{o}s problem 647 asks whether there
+is any $n>24$ for which $\tau(n-k)\le k+2$ for every $1\le k<n$. Write $\C$ for the
+set of such $n$. The following upper bound already holds when only a short initial
+segment of these inequalities is imposed. All logarithms are natural.
+
+\textbf{Proposition.} Fix $0<\alpha<\log 2/(1+\log 2)$. For a positive integer $X$, put
+$H=\lfloor(\log X)^\alpha\rfloor$. In every interval $I$ of $X$ consecutive integers,
+the number of $n\in I$ with $n>H$ and $\tau(n-k)\le k+2$ for $1\le k\le H$ is at most
+\[
+ X\exp\!\big[-c_\alpha(\log X)^\alpha\log\log X\big]
+\]
+for all sufficiently large $X$, with $c_\alpha>0$ independent of $I$.
+For $\alpha=1/3$, one may take $c_\alpha=1/100$.
+
+\textbf{Prime factors in the window.} Write $L=\log\log X$. Let $s$ be the least even
+integer at least $10HL$, let $z=X^{1/(4s)}$, and let $\Pset$ be the primes $H<p\le z$.
+For each $p\in\Pset$, set $A_p(n)=1$ if $p\mid n-k$ for some $1\le k\le H$,
+and set $A_p(n)=0$ otherwise. Exactly $H$ residue classes modulo $p$ give $A_p(n)=1$.
+Write $D(n)=\sum_{p\in\Pset}A_p(n)$. An integer with $r$ distinct prime factors has at
+least $2^r$ divisors. Thus every $n$ counted by the proposition satisfies
+\[
+ D(n)\le\sum_{k=1}^H\frac{\log\tau(n-k)}{\log2}
+ \le B,\qquad B=\frac{H\log(H+2)}{\log2}.
+\]
+For $0<t<1$, the desired count is at most $t^{-B}\sum_{n\in I}t^{D(n)}$.
+
+\textbf{A finite sieve estimate.} Set $u=1-t$ and $\lambda=\sum_{p\in\Pset}H/p$.
+For a subset $J\subseteq\Pset$ of size $j$, put $d_J=\prod_{p\in J}p$.
+The Chinese remainder theorem gives exactly $H^j$ classes modulo $d_J$ on which
+all $A_p$, $p\in J$, equal one. Counting those classes in $I$ gives
+\[
+ \left|\sum_{n\in I}\prod_{p\in J}A_p(n)-X\frac{H^j}{d_J}\right|\le H^j.
+\]
+To bound $t^{D(n)}=\prod_p(1-uA_p(n))$ from above, truncate its expansion after
+degree $s$. The even truncation is an upper bound by Bonferroni's inequalities:
+one can independently retain each prime with probability $u$ and use inclusion--exclusion
+for the event that no prime with $A_p(n)=1$ is retained. Replacing the counts in
+the resulting sum by their CRT main terms incurs total error at most
+\[
+ E\le\sum_{j=0}^{s}\binom{|\Pset|}{j}H^j\le(s+1)(Hz)^s=X^{1/4+o(1)}.
+\]
+Here $s\log H=o(\log X)$ and $z^s=X^{1/4}$.
+\newpage
+{\large\bfseries Completing the estimate}
+
+The normalized main term is the even truncation for independent events of
+probabilities $uH/p$. Its excess over the full product is at most the first
+omitted elementary symmetric sum, by the odd Bonferroni lower bound. This gives
+\[
+ \sum_{n\in I} t^{D(n)}
+ \le X\left(\prod_{p\in\Pset}(1-uH/p)
+       +\frac{(u\lambda)^{s+1}}{(s+1)!}\right)+E .
+\]
+The first term in parentheses is at most $\exp(-u\lambda)$.
+Mertens' estimate $\sum_{p\le y}1/p=\log\log y+O(1)$ gives
+\begin{align*}
+ \lambda/H
+  &=\log\log z-\log\log H+O(1)\\
+  &=(1-\alpha)L-2\log L+O_\alpha(1).
+\end{align*}
+Indeed, $\log\log z=L-\log(4s)$, $\log s=\alpha L+\log L+O(1)$, and
+$\log\log H=\log L+O_\alpha(1)$. In particular $\lambda\le HL$ eventually.
+The factorial estimate $r!\ge(r/e)^r$ and $s\ge10HL$ give
+\[
+ \frac{(u\lambda)^{s+1}}{(s+1)!}\le (e/10)^{s+1}\le e^{-10HL}.
+\]
+
+We have $B=(\alpha/\log2+o(1))HL$. Multiplying the three bounds by $t^{-B}$,
+the leading term is
+\[
+ X\exp\left[-\left((1-t)(1-\alpha)
+                  +\frac{\alpha\log t}{\log2}+o(1)\right)HL\right].
+\]
+Writing $t=1-u$, the coefficient is
+$u(1-\alpha-\alpha/\log2)+O_\alpha(u^2)$. It is positive for a sufficiently
+small fixed $u>0$ under the stated condition on $\alpha$. We can take
+$t\ge1/2$, so that $t^{-B}\le\exp[(\alpha+o(1))HL]$.
+The factorial error is then exponentially smaller than the leading bound, and
+$t^{-B}E=X^{1/4+o(1)}$. This proves the proposition after reducing the positive
+coefficient slightly. At $\alpha=1/3$, $t=3/4$ gives a coefficient larger
+than $0.028$, which allows the stated $1/100$.\hfill$\square$
+
+\textbf{What this estimates.}
+Taking $I=[1,X]\cap\mathbb Z$ and including the at most $H$ smaller integers gives
+\[
+ |\C\cap[1,X]|\ll X\exp[-(\log X)^{1/3}\log\log X/100].
+\]
+Hughes reported an upper bound of $X\exp[-(\log\log X)^{2-o(1)}]$ using
+a bound on prime factors counted with multiplicity. The sharper saving above uses
+distinct prime factors and the exponential lower bound on $\tau$.
+The upper bound still grows without bound and leaves the existence question open.
+This note gives a paper proof of the counting estimate. The separate Lean file verifies
+the auxiliary inequality $\tau(m)^6\le139^6m$.
+
+{\small
+\textbf{Sources.} T.\ F.\ Bloom, \href{https://www.erdosproblems.com/647}{problem 647 and bibliography}.
+S.\ Hughes, \href{https://github.com/scottdhughes/erdos647-proof-chain/blob/main/paper/main.tex}{\emph{Erd\H{o}s problem 647: reductions, density bounds, and the prime-tuples barrier}},
+section on density bounds. C.\ F.\ Lau, \href{https://arxiv.org/abs/2604.15042}{\emph{On the Number of
+Prime Factors of Consecutive Integers}}, Theorem 1.3, for a related existence bound with an
+unspecified constant in front of $\log k$.}
+\end{document}

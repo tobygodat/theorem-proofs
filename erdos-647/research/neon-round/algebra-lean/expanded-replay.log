@@ -1,0 +1,13 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+=== Compiling ExpandedShifts.lean ===
+'Erdos647Expanded.nine_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Expanded.cube_primes_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Expanded.no_paired_odd_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Expanded.twenty_seven_cube_root_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Expanded.thirty_six_fifth_root_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Expanded.quadruple_shift_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Expanded.pair_7_28_15_60_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Expanded.four_square_product_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Expanded.doubling_pairs_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Kernel-checking ExpandedShifts ===
+replaying ExpandedShifts

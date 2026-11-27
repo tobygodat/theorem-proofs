@@ -1,0 +1,41 @@
+{
+  "high_seeds": 163,
+  "single_prime_transfer_supergraph": 49722777,
+  "exact_violations_at_only_fourteen_prime_roots": {
+    "27150452403986778867000": 29,
+    "77733076741658784646200": 35,
+    "160534770496277774196600": 34,
+    "594789596582406292267200": 39,
+    "1108202723049422339539200": 32,
+    "1876581924902671232446200": 35
+  },
+  "unrestricted_intermediate_two_prime_graph": 1135700,
+  "translated_families": {
+    "dyadic": {
+      "seed_count": 23376,
+      "finite_distinct": 5984256,
+      "entire_positive_rays_excluded": 22303,
+      "rays_remaining": 1073,
+      "period_residues_remaining": 89351,
+      "targeted_extra_integers_excluded": 2859232
+    },
+    "ternary": {
+      "seed_count": 23376,
+      "finite_distinct": 5984256,
+      "entire_positive_rays_excluded": 22519,
+      "rays_remaining": 857,
+      "period_residues_remaining": 42920,
+      "targeted_extra_integers_excluded": 1373440
+    }
+  },
+  "two_leg_joint_maps": {
+    "admissible": 316,
+    "obstructed": 232
+  },
+  "universally_obstructed_destinations": 73,
+  "new_double_first_failure": [
+    7,
+    16
+  ],
+  "new_double_total_failures": 36
+}

@@ -1,0 +1,5 @@
+interval (10000000000000000000000, 10000001000000000000000]
+base multiples 2775002775
+four-prime survivors 108815040
+all modular survivors 9307
+survivors without a verified failing shift 0

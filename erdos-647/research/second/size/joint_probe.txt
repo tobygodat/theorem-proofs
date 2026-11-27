@@ -1,0 +1,71 @@
+=== JOINT FACTORIZATION & LOWER-TAIL PROBE AT X ~ 10^13 ===
+
+Config y=5, K=200, H_split=12, M=38880000, Nt=10000, L=29.289021
+  ALL  (1..200): mean=25.795500, Var_act=7.871280 vs Var_ind=11.088638 (ratio=0.709851, net_cov=-3.217358)
+  TIGHT(1..12): mean=9.093100, Var_act=1.315632 vs Var_ind=1.515534 (ratio=0.868098, net_cov=-0.199901)
+  BULK (13..200): mean=16.702400, Var_act=6.763834 vs Var_ind=9.573104 (ratio=0.706546, net_cov=-2.809270)
+  Cross Cov(TIGHT, BULK) = -0.104093
+  Pairwise cov breakdown: shared-prime pairs (13762) sum=5.527112; smooth-diff pairs (6138) sum=-8.744471
+  Conditioned on A_1 (n-1 prime, n=1299): E[N_bulk | A_1] = 16.649731 vs uncond 16.702400
+  Conditioned on A_2 (SG pair,   n=154): E[N_bulk | A_2] = 17.123377 vs uncond 16.702400
+  BULK-ONLY lower tail P(N_bulk <= m) [Actual vs Indep-Marginals]:
+    m= 8: act=0.000500  ind=0.002290  ratio=0.218376
+    m= 9: act=0.001800  ind=0.006959  ratio=0.258644
+    m=10: act=0.006900  ind=0.018179  ratio=0.379566
+    m=11: act=0.020400  ind=0.041387  ratio=0.492911
+    m=12: act=0.051700  ind=0.083151  ratio=0.621764
+    m=13: act=0.104500  ind=0.149103  ratio=0.700857
+    m=14: act=0.197200  ind=0.241185  ratio=0.817630
+    m=15: act=0.323900  ind=0.355585  ratio=0.910892
+    m=16: act=0.474700  ind=0.482771  ratio=0.983281
+
+Config y=7, K=120, H_split=12, M=1333584000, Nt=3500, L=29.632689
+  ALL  (1..120): mean=24.550857, Var_act=7.598842 vs Var_ind=10.092768 (ratio=0.752900, net_cov=-2.493926)
+  TIGHT(1..12): mean=9.086000, Var_act=1.580890 vs Var_ind=1.724103 (ratio=0.916935, net_cov=-0.143213)
+  BULK (13..120): mean=15.464857, Var_act=6.296194 vs Var_ind=8.368665 (ratio=0.752353, net_cov=-2.072472)
+  Cross Cov(TIGHT, BULK) = -0.139121
+  Pairwise cov breakdown: shared-prime pairs (3410) sum=3.337338; smooth-diff pairs (3730) sum=-5.831264
+  Conditioned on A_1 (n-1 prime, n=544): E[N_bulk | A_1] = 15.437500 vs uncond 15.464857
+  Conditioned on A_2 (SG pair,   n=71): E[N_bulk | A_2] = 15.183099 vs uncond 15.464857
+  BULK-ONLY lower tail P(N_bulk <= m) [Actual vs Indep-Marginals]:
+    m= 6: act=0.000286  ind=0.000434  ratio=0.658109
+    m= 7: act=0.000286  ind=0.001737  ratio=0.164506
+    m= 8: act=0.001714  ind=0.005763  ratio=0.297490
+    m= 9: act=0.006286  ind=0.016167  ratio=0.388797
+    m=10: act=0.020000  ind=0.038976  ratio=0.513130
+    m=11: act=0.051143  ind=0.081876  ratio=0.624635
+    m=12: act=0.117429  ind=0.151749  ratio=0.773832
+    m=13: act=0.220000  ind=0.251070  ratio=0.876251
+    m=14: act=0.358000  ind=0.375080  ratio=0.954462
+    m=15: act=0.512857  ind=0.511840  ratio=1.001986
+
+Config y=11, K=48, H_split=12, M=3841992000, Nt=1600, L=29.564799
+  ALL  (1..48): mean=19.160000, Var_act=5.390650 vs Var_ind=6.712701 (ratio=0.803052, net_cov=-1.322051)
+  TIGHT(1..12): mean=9.139375, Var_act=1.688700 vs Var_ind=1.912812 (ratio=0.882836, net_cov=-0.224112)
+  BULK (13..48): mean=10.020625, Var_act=3.847700 vs Var_ind=4.799889 (ratio=0.801623, net_cov=-0.952189)
+  Cross Cov(TIGHT, BULK) = -0.072875
+  Pairwise cov breakdown: shared-prime pairs (237) sum=0.819245; smooth-diff pairs (891) sum=-2.141295
+  Conditioned on A_1 (n-1 prime, n=254): E[N_bulk | A_1] = 10.035433 vs uncond 10.020625
+  Conditioned on A_2 (SG pair,   n=46): E[N_bulk | A_2] = 10.065217 vs uncond 10.020625
+  BULK-ONLY lower tail P(N_bulk <= m) [Actual vs Indep-Marginals]:
+    m= 4: act=0.000000  ind=0.004045  ratio=0.000000
+    m= 5: act=0.006875  ind=0.016311  ratio=0.421488
+    m= 6: act=0.031250  ind=0.050301  ratio=0.621257
+    m= 7: act=0.096250  ind=0.122956  ratio=0.782803
+    m= 8: act=0.218125  ind=0.245390  ratio=0.888892
+    m= 9: act=0.398750  ind=0.410659  ratio=0.971000
+    m=10: act=0.609375  ind=0.591434  ratio=1.030334
+
+Config y=13, K=24, H_split=12, M=21648376800, Nt=360, L=29.432986
+  ALL  (1..24): mean=12.183333, Var_act=2.916389 vs Var_ind=2.807701 (ratio=1.038711, net_cov=0.108688)
+  TIGHT(1..12): mean=8.213889, Var_act=1.623696 vs Var_ind=1.599807 (ratio=1.014932, net_cov=0.023889)
+  BULK (13..24): mean=3.969444, Var_act=1.312955 vs Var_ind=1.207894 (ratio=1.086979, net_cov=0.105062)
+  Cross Cov(TIGHT, BULK) = -0.010131
+  Pairwise cov breakdown: shared-prime pairs (13) sum=0.055818; smooth-diff pairs (263) sum=0.052870
+  Conditioned on A_1 (n-1 prime, n=56): E[N_bulk | A_1] = 3.928571 vs uncond 3.969444
+  Conditioned on A_2 (SG pair,   n=11): E[N_bulk | A_2] = 3.545455 vs uncond 3.969444
+  BULK-ONLY lower tail P(N_bulk <= m) [Actual vs Indep-Marginals]:
+    m= 0: act=0.002778  ind=0.000654  ratio=4.247170
+    m= 1: act=0.016667  ind=0.011777  ratio=1.415185
+    m= 2: act=0.097222  ind=0.085489  ratio=1.137244
+    m= 3: act=0.308333  ind=0.321972  ratio=0.957642

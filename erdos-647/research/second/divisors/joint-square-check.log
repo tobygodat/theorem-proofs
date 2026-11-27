@@ -1,0 +1,10 @@
+prime 17 forbidden roots 9 offset 21621599
+prime 19 forbidden roots 7 offset 2227024799
+prime 23 forbidden roots 9 offset 113967453599
+prime 29 forbidden roots 7 offset 1559609251199
+prime 31 forbidden roots 11 offset 6217788376799
+prime 37 forbidden roots 9 offset 3760710163610399
+prime 41 forbidden roots 7 offset 73218819105431999
+prime 43 forbidden roots 9 offset 3140061475459708799
+direct comparison 5000 25000 71 53 matching endpoints 383
+direct comparison 12345 50000 67 127 matching endpoints 54

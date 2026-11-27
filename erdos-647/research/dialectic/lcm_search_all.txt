@@ -1,0 +1,24 @@
+
+=== 14-prime + {21,120} hunt on lcm(1..31)=72201776446800, t in [1024, 500001024), B=1000 ===
+Summary: tested=500000000, survived_sieve=34959
+  passed: [1]=6390 [2]=1606 [3]=390 [4]=92 [5]=30 [6]=4 [7]=1
+  exact_14_plus_21_and_120=0
+
+=== Statistical Benchmark at ~1e23 (300 samples per family) ===
+Uniform [1e23, 2e23]         meanN=51.44 +/- 0.25 [min=39, max=62] | meanE=2374.3 +/- 172.9 [min=281]
+360360 | n [1e23, 2e23]      meanN=52.16 +/- 0.26 [min=41, max=66] | meanE=1705.2 +/- 79.1 [min=324]
+lcm(1..31) | n [1e23,2e23]   meanN=46.62 +/- 0.27 [min=35, max=60] | meanE=822.3 +/- 41.0 [min=171]
+lcm(1..43) | n [1e23,2e23]   meanN=42.36 +/- 0.25 [min=30, max=54] | meanE=627.9 +/- 27.8 [min=108]
+lcm(1..49) | n [1e23..]      meanN=43.02 +/- 0.28 [min=30, max=61] | meanE=642.9 +/- 37.1 [min=178]
+
+=== Direct Multi-Shift N(n)/E(n) Optimizer on lcm(1..43)=9419588158802421600, t in [160, 16000160) ===
+Optimizer done: scanned=16000000, fully_evaluated=0
+  BEST N(n)=999999 (E=0) at n=0
+  BEST E(n)=999999 (N=0) at n=0
+  BEST first_fail=0 at n=0
+
+=== Direct Multi-Shift N(n)/E(n) Optimizer on lcm(1..49)=3099044504245996706400, t in [4, 10000004) ===
+Optimizer done: scanned=10000000, fully_evaluated=0
+  BEST N(n)=999999 (E=0) at n=0
+  BEST E(n)=999999 (N=0) at n=0
+  BEST first_fail=0 at n=0

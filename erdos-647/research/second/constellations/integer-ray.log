@@ -1,0 +1,16 @@
+map 196608 -4684680 survivors 1
+map 262144 -4684680 survivors 4
+map 294912 -4684680 survivors 6
+map 393216 -4684680 survivors 2
+map 524288 -4684680 survivors 2
+map 589824 -4684680 survivors 0
+map 786432 -4684680 survivors 3
+map 1179648 -4684680 survivors 0
+map 1572864 -4684680 survivors 4
+map 2359296 -4684680 survivors 0
+map 4718592 -4684680 survivors 0
+seeds 23376 maps 11 positive_iterations 256 total_input_map_exponents 65826816 after_trial_division 22
+indices 22 above_1e22 22 invalid_2adic 0 reached_modular_powers 22 anchors 22 0 0 0 0 0 0 0 0 0 0 0 0 0 0 finished_by_passing_count 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+real 0.33
+user 0.32
+sys 0.00

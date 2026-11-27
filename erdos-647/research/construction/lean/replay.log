@@ -1,0 +1,2 @@
+'Erdos647Tuple.passes_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Tuple.fails_at_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,63 @@
+{
+  "constants": {
+    "critical_height_exponent": 1.88416938536372,
+    "smooth_cutoff_exponent_limit": 0.530737845423043,
+    "rational_example_delta": "10/19",
+    "rho_upper_for_beta0_1.89": "2762/3125",
+    "weighted_sieve_coefficient_divided_by_2exp_gamma": 0.02987892535966161,
+    "prime_window_single_label_saving_lower_bound": 0.024102366666666666,
+    "fourteen_root_sieve_modulus_cost": 106,
+    "fourteen_root_window_single_label_saving_lower_bound": 0.6338968421052632,
+    "chen_theta_times_constant_rigorous_lower_bound": 0.029056963008620533,
+    "chen_switched_integral_rigorous_upper_bound": 0.36771984421810194
+  },
+  "block_comparison": {
+    "period": 15015,
+    "exact_survivors": 1200,
+    "weights_on_period": [
+      1200,
+      1840
+    ],
+    "last_113": [
+      8,
+      8,
+      12
+    ]
+  },
+  "valuation_tree": {
+    "period": 675,
+    "labels": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "terminal_residues_checked": 675,
+    "prime_model_weighted_sum": 1800,
+    "max_terms_on_one_residue": 12
+  },
+  "limited_independence": {
+    "labels": 15,
+    "rank": 4,
+    "joint_patterns": 25931,
+    "new_void_probability": 0
+  },
+  "two_stage_endpoint": {
+    "base": 16,
+    "external": 17,
+    "consecutive_base_points": 425425,
+    "conditioned_product_counts": [
+      10800,
+      4200,
+      1395,
+      300
+    ],
+    "arithmetic_counts_in_one_external_class": [
+      10800,
+      4200,
+      1395,
+      300
+    ],
+    "pairwise_failure_correlations_checked": 6
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "groups": {
+    "collision2": {
+      "completed_batches": 290,
+      "12": 22,
+      "13": 3
+    },
+    "core0": {
+      "completed_batches": 256,
+      "12": 15,
+      "13": 1
+    },
+    "core1": {
+      "completed_batches": 256,
+      "12": 48
+    },
+    "g0": {
+      "completed_batches": 249,
+      "12": 419,
+      "13": 26
+    },
+    "narrow0": {
+      "completed_batches": 170,
+      "12": 590,
+      "13": 44,
+      "14": 3
+    },
+    "profile0": {
+      "completed_batches": 720,
+      "12": 366,
+      "13": 26
+    },
+    "wide0": {
+      "completed_batches": 238,
+      "12": 604,
+      "13": 43,
+      "14": 3
+    }
+  },
+  "distinct_seeds": 2213,
+  "decimal_line_sha256": "3bb41e3a3711a437ae10b8e2ef612502db85f4e74b0c24043a21970bbde02131"
+}

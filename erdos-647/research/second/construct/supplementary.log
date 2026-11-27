@@ -1,0 +1,4 @@
+16 {'rays': 24046, 'nonsquare_rays': 24046, 'unit_exceptions': 0, 'unit_above_cutoff': 0} largest_unit 0 square_offsets {}
+56 {'rays': 1776, 'nonsquare_rays': 1776, 'unit_exceptions': 0, 'unit_above_cutoff': 0} largest_unit 0 square_offsets {}
+120 {'rays': 2792, 'nonsquare_rays': 2792, 'unit_exceptions': 0, 'unit_above_cutoff': 0} largest_unit 0 square_offsets {}
+total {'rays': 28614, 'nonsquare_rays': 28614, 'unit_exceptions': 0, 'unit_above_cutoff': 0}

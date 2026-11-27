@@ -1,0 +1,63 @@
+{
+  "single_prime_full_orbits_for_a_ge_4": {
+    "31": [
+      1,
+      2,
+      4,
+      5,
+      8,
+      9,
+      10,
+      16,
+      18,
+      20
+    ]
+  },
+  "three_prime_period": 40,
+  "three_prime_odd_modulus": 21607,
+  "all_late_classes": 7370,
+  "entire_classes_including_mod_16": 58622,
+  "entire_density_among_odd_c_multiple_of_45045": "29311/86428",
+  "single_prime_entire_density_including_dyadic_branch": "39/124",
+  "example_odd_part": 37229566496836949235,
+  "example_cover": {
+    "17": {
+      "c_residue": 5,
+      "order": 8,
+      "forbidden": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "31": {
+      "c_residue": 12,
+      "order": 5,
+      "forbidden": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    "41": {
+      "c_residue": 4,
+      "order": 20,
+      "forbidden": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        13,
+        14,
+        18,
+        19
+      ]
+    }
+  }
+}

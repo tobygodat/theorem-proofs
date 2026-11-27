@@ -1,0 +1,42 @@
+=== 1. EXACT FIRST-DEATH CUTOFFS ON ALL 14 LUCAS-CERTIFIED CHAMPIONS (descent/certs/*.json) ===
+Cert file                                           n #viol   d_*(n) Kind W_d k_win B_{d-1} d_*/sqrt(n)  d_* factors
+cert_E64_tie1.json            19850695550946678337920    30       86    C   1     8       5   6.104e-10  2 * 43
+cert_E64_tie2.json            13932957088774783659600    32       59    P   1     1       1   4.998e-10  59
+cert_M47_x4_N25.json          12396178016983986825600    25       61    P   1     4       3   5.479e-10  61
+cert_N21_global.json         298029777781172668751520    21       43    P   1     4       3   7.877e-11  43
+cert_N22_K14_8.json           21103499766639983893200    22       53    P   1     6       4   3.648e-10  53
+cert_N23_K14_6_E116.json     366342882620123836627200    23       43    P   1     4       3   7.104e-11  43
+cert_N25_K14_8_E200.json     367068901518235412496000    25      895    C   1     5       3   1.477e-09  5 * 179
+cert_N27_K14_10.json          57982205084921332815600    27      477    C   1    18      10   1.981e-09  3^2 * 53
+cert_N34_K14_11.json          10005627651536422825920    34      452    C   1    40      21   4.519e-09  2^2 * 113
+cert_N37_K14_11_M43.json      50466885415321317742800    37       47    P   1     6       4   2.092e-10  47
+cert_br56_N24.json            40937322882956033734200    24       82    C   1    24      13   4.053e-10  2 * 41
+cert_bulk11_E180_1e22.json    10272557779799547632400    25       41    P   1     1       1   4.045e-10  41
+cert_bulk11_E272.json         56417236417955964751200    25       67    P   1     1       1   2.821e-10  67
+cert_bulk11_low_n.json        19883237542804692856800    24      146    C   1    12       7   1.035e-09  2 * 73
+Summary across 14 champions: P=8, Q=0, C=6, ties=0
+Global N=21 champion (n=298029777781172668751520): d_*(n)=43 (P) at k=4, followed by:
+  d_k=        43 (P)  k=   4  tau=  24  B_{d-1}=   3  t=6930925064678434157012
+  d_k=       500 (C)  k=  20  tau=  48  B_{d-1}=  11  t=596059555562345337503
+  d_k=       566 (C)  k=   8  tau=  32  B_{d-1}=   5  t=526554377705252064932
+  d_k=       591 (C)  k=  30  tau= 128  B_{d-1}=  16  t=504280503859852231390
+  d_k=       873 (C)  k=  18  tau=  24  B_{d-1}=  10  t=341385770654264225374
+  d_k=     16208 (C)  k=  16  tau=  40  B_{d-1}=   9  t=18387819458364552613
+
+=== 2. CROSS-CHECK ON research/second/divisors/joint-shell.jsonl (34 14-PRIME ENDPOINTS) ===
+Loaded 34 endpoints: d_*(n) in [133, 1585], median=383
+  Kind breakdown: P=4, Q=1, C=29 (85.3% composite)
+  d_*(n)/sqrt(n) range: [3.864e-12, 6.447e-09]
+
+=== 3. INDEPENDENT AUDIT OF W_167(n_0)=2 AND SEARCH FOR SMALLER DOUBLE-TIE CUTOFF d < 167 ===
+[VERIFIED] death-negative 73-digit n_0: 360360|n_0, 0 fails at d=166, W_167(n_0)=2 at [(1, 1), (168, 85)]
+No smaller double tie found below d = 167.
+
+=== 4. EXACT CONSTANTS, 4*tau(k) <= k+2 THRESHOLD, AND CONVEXITY INVARIANT ===
+Exact set {k >= 1 : 4*tau(k) > k + 2} (14 values): [1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 16, 18, 20, 24]
+c0 = 1.3197774895, 2*c0 = 2.6395549790
+kappa = 0.7410015877, 2*kappa = 1.4820031753, 2 - 2*kappa = 0.5179968247
+2*(c0 - kappa) = 1.1575518036 (smooth-part vs complete-sieve density exponent gap)
+e^(1/(2*kappa)) = 1.9635663515 (max unslackened additive step ratio D1/D0)
+sqrt(e) = 1.6487212707, 1/sqrt(e) = 0.6065306597
+e*log(2) = 1.8841693854, 1/(e*log(2)) = 0.5307378454

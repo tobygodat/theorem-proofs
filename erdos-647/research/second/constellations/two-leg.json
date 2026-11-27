@@ -1,0 +1,48 @@
+{
+  "formal_endpoint_maps": 1383,
+  "translated_endpoint_maps": 548,
+  "translated_slot_patterns": 1076,
+  "max_reduced_ratio_height": 1677721600,
+  "lowest_height_translations": [
+    [
+      10,
+      21,
+      360360
+    ],
+    [
+      21,
+      10,
+      -360360
+    ],
+    [
+      25,
+      28,
+      360360
+    ],
+    [
+      28,
+      25,
+      -360360
+    ],
+    [
+      15,
+      49,
+      -720720
+    ],
+    [
+      49,
+      15,
+      720720
+    ],
+    [
+      27,
+      56,
+      -360360
+    ],
+    [
+      56,
+      27,
+      360360
+    ]
+  ]
+}

@@ -1,0 +1,162 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1.02in,right=1.02in,top=.88in,bottom=.88in]{geometry}
+\usepackage{amsmath,amssymb,microtype,xcolor}
+\usepackage[colorlinks=true,urlcolor=blue!55!black]{hyperref}
+\newcommand{\Pset}{\mathcal P}
+\newcommand{\Em}{\mathbb E_m}
+\newcommand{\Ea}{\mathbb E_a}
+\newcommand{\Pm}{\mathbb P_m}
+\newcommand{\Pa}{\mathbb P_a}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.46em}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\raggedbottom
+\begin{document}
+{\Large\bfseries How often can an integer pass the Erd\H{o}s--Selfridge test?}\par
+{\small Research note \hfill 27 November 2026}
+
+Erd\H{o}s and Selfridge asked whether there exists an integer $n>24$ such that
+$\tau(n-k)\le k+2$ for every $1\le k<n$, where $\tau$ counts positive divisors.
+We give an upper bound on the number of integers that pass the first
+$\lfloor\log X\rfloor$ tests in any interval of length $X$. All logarithms are natural.
+
+\textbf{Proposition.} Let $I$ be an interval of $X$ consecutive integers and put
+$H=\lfloor\log X\rfloor$. Uniformly in the location of $I$, for all sufficiently large $X$,
+\[
+ \#\{n\in I:n>H,\ \tau(n-k)\le k+2\text{ for all }1\le k\le H\}
+ \ \ll\ X\exp\!\left(-\frac{\sqrt{\log X}}{2000\log\log X}\right).
+\]
+In particular the same upper bound holds for the number of full candidates up to $X$,
+since the omitted integers $n\le H$ contribute at most $H$.
+
+\textbf{1. Count the shifts that have too many distinct prime factors.}
+Set $L=\log X$, $\eta=10^{-3}$, $z=\exp(\eta\sqrt L)$, and
+$\Pset=\{p\text{ prime}:H<p\le z\}$. For each $1\le k\le H$, let $W_k$ count the
+primes of $\Pset$ whose residue is $k$. In the arithmetic setting the residue is
+$n\bmod p$, with $n$ taken uniformly from $I$. In a comparison model, take one
+independent uniform residue at each prime. Use subscripts $a$ and $m$ for these
+two distributions. Put $A_k=\{2^{W_k}>k+2\}$ and $V=\sum_{k=1}^{H}\mathbf1_{A_k}$.
+If $n>H$, each of the $2^{W_k}$ products of subsets of those primes divides $n-k$.
+Thus every integer counted in the proposition has $V=0$.
+
+In the model all $W_k$ have the same distribution, denoted by $W$. Write $Y=2^W$.
+Mertens' prime reciprocal estimate and $\sum_{p>H}p^{-2}=o(1)$ give
+\[
+ B=\Em Y=\prod_{p\in\Pset}(1+1/p)
+      \sim\frac{\log z}{\log H}\sim\frac{\eta\sqrt L}{\log L},
+ \qquad
+ \Em Y^2=\prod_{p\in\Pset}(1+3/p)\le B^3 .
+\]
+Exactly $\min\{H,(Y-3)_+\}$ of the integer thresholds $k+2$ lie strictly below $Y$.
+Summing the marginal probabilities, and bounding the lost tail by $\Em Y^2/H$, gives
+\[
+  B-3-B^3/H\ \le\ \lambda:=\Em V
+       =\Em\min\{H,(Y-3)_+\}\ \le\ B.
+\]
+In particular $\lambda\sim B$ since $B^2/H=o(1)$. This use of the different thresholds
+keeps track of large divisor counts even when they occur at relatively few shifts.
+
+\newpage
+{\large\bfseries The independent model and its arithmetic error}
+
+\textbf{2. Dependence between shifts in the model.}
+For a fixed prime, at most one of the $H$ labels can occur. The label indicators are
+negatively associated: for increasing functions on disjoint sets of labels, subtract
+each function's value at the all-zero vector. The adjusted functions are nonnegative
+and their product vanishes, so their covariance is nonpositive. Independent unions
+of negatively associated vectors retain the property: condition on one vector,
+apply the covariance inequality to the other, then apply it to the conditional
+means. Increasing functions of disjoint sets of coordinates also retain it.
+
+Apply these facts to the indicators of the $A_k$. The covariance inequality also
+holds for two decreasing functions by negating both. Taking products of nonnegative
+indicators, or their complements, gives
+\[
+   \Pm(V=0)\le\prod_{k=1}^{H}(1-\Pm(A_k))\le e^{-\lambda},
+   \qquad
+   \Em\binom Vj\le\frac{\lambda^j}{j!}.
+\]
+
+\textbf{3. Transfer intersections to actual integers.}
+Let $R$ be the smallest even integer at least $10\lambda$, and let
+$T=\lceil100R\log(H+2)\rceil$. Fix $J\subseteq\{1,\ldots,H\}$ of size $1\le r\le R$.
+Write $F_J$ for the indicator of $\bigcap_{k\in J}A_k$.
+It is a Boolean function of at most $rz$ indicators $X_{p,k}$ recording whether
+prime $p$ chose label $k\in J$. Let $U=\sum_{p,k}X_{p,k}$, over these indicators,
+and $\mu=\sum_{p\in\Pset}1/p$. In the model $U$ is a sum of independent
+Bernoulli variables with parameters $r/p$, so $\Em\binom UT\le(r\mu)^T/T!$.
+
+Express $F_J$ as its multilinear polynomial on the Boolean cube. A coefficient
+of degree $d$ is an alternating sum of $2^d$ values of $F_J$, hence has absolute
+value at most $2^d$. The truncation through degree $T$ is exact on inputs with
+$U\le T$. Otherwise its error is bounded by
+\[
+  1+\sum_{d=0}^T2^d\binom Ud
+  \ \le\ (1+3^T)\binom UT ,
+\]
+since $\binom Ud\le\binom UT\binom Td$ when $U\ge T$.
+
+A monomial requiring two different labels at a prime vanishes in both distributions.
+Every compatible monomial specifies one residue modulo the product of its primes.
+By the Chinese remainder theorem its two probabilities differ by at most $1/X$,
+at every location of $I$. Apply this to the truncated polynomial and to
+$\binom UT$, which is the sum of the squarefree degree-$T$ monomials. The result is
+\[
+ |\Ea F_J-\Em F_J|
+ \ \le\ 2(1+3^T)\frac{(r\mu)^T}{T!}
+              +\frac{(10rz)^{T+1}}{X}.
+\]
+For the rounding term one may sum
+$\sum_{d\le T}2^d\binom{\lfloor rz\rfloor}{d}
++(1+3^T)\binom{\lfloor rz\rfloor}{T}$. The displayed bound dominates this sum
+for all sufficiently large $X$.
+
+\newpage
+{\large\bfseries The bound for actual intervals}
+
+\textbf{4. Sum the errors before taking the zero-event probability.}
+We have $\mu\le2\log(H+2)$ eventually. Since $r\le R$, both $T!\ge(T/e)^T$
+and $T\ge100R\log(H+2)$ imply
+\[
+ 2(1+3^T)\frac{(r\mu)^T}{T!}\ll (6e/100)^T\ll e^{-T}.
+\]
+There are at most $(H+1)^{R+1}$ sets $J$ to compare. Its logarithm is
+at most $(1/100+o(1))T$. For the second error term,
+\begin{align*}
+ R&\sim 10\eta\sqrt L/\log L,\qquad T\sim1000\eta\sqrt L,\\
+ (T+1)\log(10Rz)&=(1000\eta^2+o(1))L .
+\end{align*}
+It follows that the sum of all the comparison errors is
+$O(e^{-T/2}+X^{-1/2})$. In particular the errors are controlled even after
+summing over the sets of shifts.
+
+The even Bonferroni truncation through order $R$ bounds $\Pa(V=0)$ from above.
+Replace its intersection probabilities by the model values. The adjoining odd
+truncation in the model bounds the difference from $\Pm(V=0)$ by
+$\Em\binom V{R+1}$. Hence
+\[
+ \Pa(V=0)\le e^{-\lambda}
+          +\left(\frac{e\lambda}{R+1}\right)^{R+1}
+          +O(e^{-T/2}+X^{-1/2})\ll e^{-\lambda}.
+\]
+Finally $\lambda\sim\eta\sqrt L/\log L$, so
+$\lambda\ge\sqrt L/(2000\log L)$ for large enough $X$. Multiplication by $X$
+proves the proposition.\hfill$\square$
+
+\textbf{Scope.} Hughes reported an upper bound of
+$X\exp(-(\log\log X)^{2-o(1)})$, obtained from a bound on the number of prime
+factors counted with multiplicity. The proposition gives a stronger asymptotic
+saving. Its right-hand side still tends to infinity. An exceptional integer above
+24 remains possible. This is a paper proof with a separate mathematical review.
+The Lean files accompanying the investigation have their own statements.
+
+{\small
+\textbf{Sources.}
+P.\ Erd\H{o}s, \href{https://www.renyi.hu/~p_erdos/1979-23.pdf}{\emph{Some unconventional problems in number theory}},
+pp.\ 72--73.
+T.\ F.\ Bloom, \href{https://www.erdosproblems.com/647}{problem 647 and discussion}.
+S.\ Hughes, \href{https://github.com/scottdhughes/erdos647-proof-chain/blob/main/paper/main.tex}{\emph{Erd\H{o}s problem 647: reductions, density bounds, and the prime-tuples barrier}},
+section on density bounds. For a related existence result on prime factors of backward
+shifts, see C.\ F.\ Lau, \href{https://arxiv.org/abs/2604.15042}{\emph{On the Number of Prime Factors of Consecutive Integers}}, Theorem 1.3.}
+\end{document}

@@ -1,0 +1,183 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=.94in,right=.94in,top=.83in,bottom=.83in]{geometry}
+\usepackage{amsmath,amssymb,microtype,xcolor}
+\usepackage[colorlinks=true,urlcolor=blue!55!black]{hyperref}
+\newcommand{\sm}[1]{(#1)_{\le y}}
+\newcommand{\F}{\mathcal F}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\raggedbottom
+\begin{document}
+{\Large\bfseries Large prime factors at every violating shift}\par
+{\small Erd\H{o}s--Selfridge problem 647 \hfill 27 November 2026}
+
+Write $\tau(m)$ for the number of positive divisors of $m$, and $m_{\le y}$ for
+the largest divisor of $m$ whose prime factors are at most $y$. The prize
+problem asks for an $n>24$ with $\tau(n-k)\le k+2$ for every $1\le k<n$.
+Here we determine how much of a violation can be detected using primes up to
+a growing cutoff. Put
+\[
+  \alpha=\min_{s>1}\frac{2^s-1}{s-1}=2.9882062978\ldots .
+\]
+
+\textbf{Theorem.} Fix $0<\delta<1/(1+\alpha)$ and put
+$y=\exp((\log X)^\delta)$. For every sufficiently large $X$ there are
+$X^{1-o(1)}$ integers $X<n\le2X$ satisfying
+\[
+              2\tau(\sm{n-k})\le k+2\qquad(1\le k<n).
+\]
+These integers can all be chosen so that $k=1$ violates the full divisor
+inequality. At every violating shift, $n-k$ has at least two prime factors
+larger than $y$, counted with multiplicity.
+
+\textbf{A version with prescribed small factors.} Choose fixed nonpositive
+integers $c_p$, one per prime, with $c_p=0$ except at finitely many primes.
+For $k\ge1$ and a fixed $B\ge1$, put
+\[
+ D(k)=\prod_p p^{v_p(k-c_p)},\qquad
+ \F_B=\{k\ge1:B\tau(D(k))>k+2\}.
+\]
+The product divides $\prod_c(k-c)$ over the distinct centers $c$, including
+zero, so $\tau(D(k))=k^{o(1)}$ and $\F_B$ is finite. For $X^{1-o(1)}$ integers
+$n$ in the stated interval, the set of $1\le k<n$ with
+$B\tau(\sm{n-k})>k+2$ is exactly $\F_B$. One may again require a genuine
+violation at $k=1$. Taking every $c_p=0$ and $B=2$ gives the theorem, since
+$2\tau(k)\le k+2$ and $\tau(m)=\tau(m_{\le y})\tau(m/m_{\le y})$.
+
+\textbf{Fourteen exceptional shifts.} Take $c_2=-8$, $c_5=-30$ and $c_p=0$
+elsewhere. For $B=4$ the finite set is
+\[
+ \F_4=\{1,2,3,4,5,6,8,9,10,12,18,20,24,120\}.
+\]
+For these $n$, a violation at any other shift needs at least \emph{three}
+prime factors above $y$, counted with multiplicity. At the fourteen displayed
+shifts, $2\tau(D(k))\le k+2$. The finite computation and an elementary bound
+for its tail are given on the last page.
+
+\textbf{Choice of progression.} Set $L=\log X$. Choose $s>1$ and $a$ with
+\[
+             (2^s-1)/(s-1)<a<1/\delta-1.
+\]
+Put $h=\lceil(\log y)^a\rceil$ and $T=h\log\log y$.
+For each $p\le2h$ choose the least positive $e_p$ with $p^{e_p}>h+\max_p|c_p|$.
+Prescribe $n\equiv c_p\bmod p^{e_p}$. Also prescribe $n\equiv1$ modulo two
+distinct primes in $(y,4y]$, which exist by Bertrand's postulate. Write $Q$
+for the product of all these moduli. Since each small-prime power is
+$O(h^2)$ and $\pi(2h)\ll h/\log h$,
+$\log Q=O(h+\log y)=o(T)$. The two extra primes guarantee $\tau(n-1)\ge4$.
+
+\newpage
+{\large\bfseries Counting in the prescribed progression}
+
+Let $\mathcal P$ be the primes $2h<p\le y$. At each such prime delete the
+$h$ residues $1,\ldots,h$ for $n$, and let $\mathcal S$ be the integers in
+$(X,2X]$ satisfying all the restrictions. Set
+\[
+           V=\prod_{p\in\mathcal P}(1-h/p),\qquad S=XV/Q .
+\]
+Mertens' estimate gives $\sum_{p\in\mathcal P}h/p\le2T$ for large $X$.
+The sharper bound $h(\log\log y+O(1))$ and $\log(1-u)\ge-2u$ for
+$0\le u\le1/2$ give $V\ge e^{-3T}$, hence $S\ge Xe^{-4T}$.
+For $k\le h$ every prime dividing $D(k)$ is at most $2h$ for large $X$.
+The progression fixes the valuations exactly there, and the deleted residues
+exclude every prime from $\mathcal P$. Thus $\sm{n-k}=D(k)$.
+
+\textbf{Uniform count with a divisor condition.} Put $r=\lceil80T\rceil$,
+$D_0=y^r$ and $R=2r$. Given a positive $y$-smooth $d\le D_0$, impose
+$n\equiv k\bmod d$. An incompatible condition contributes zero. Otherwise
+the resulting progression has modulus $\ell=\operatorname{lcm}(Q,d)$.
+Deletion is automatic at primes of $\mathcal P$ dividing $d$. Write
+$V_d=\prod_{p\in\mathcal P,\,p\nmid d}(1-h/p)$. Uniformly in $d$ and $k$,
+\[
+ \#\{n\in\mathcal S:d\mid n-k\}=(1+o(1))\,XV_d/\ell .\tag{1}
+\]
+Indeed the Bonferroni sums at degrees $R-1,R$ enclose the count. For a given
+set of deletion primes, each assignment of one forbidden residue to each
+prime specifies one class in the progression, with rounding error at most
+one. The total rounding error is at most $(1+hy)^{R+1}=X^{o(1)}$, since
+$T\log y=L^{(a+1)\delta+o(1)}=o(L)$. The corresponding independent
+products enclose $V_d$ with gap at most $(2eT/R)^R=o(e^{-3T})$. This is
+$o(V_d)$. Since $\ell\le QD_0=X^{o(1)}$, rounding is also a uniform
+relative $o(1)$. Setting $d=1$ gives $\#\mathcal S=(1+o(1))S$.
+
+\textbf{Truncating large prime powers.} Put $K=\lceil e^{12T}\rceil$ and let
+$\Omega$ count prime factors with multiplicity. Discard any $n$ having
+$\Omega(\sm{n-k})>r$ for at least one $1\le k\le K$. Here $K=o(X)$.
+For $u=3/2$ a positive divisor expansion gives
+\[
+  \sum_{m\le2X}u^{\Omega(m_{\le y})}
+   \le 2X\prod_{p\le y}\left(1+\frac{u-1}{p-u}\right)
+   \ll X(\log y)^{u-1}.
+\]
+The discarded count among \emph{all} integers is
+$O(XK(\log y)^{1/2}(3/2)^{-r})=o(S)$. At each retained $n$ and $k\le K$,
+every divisor of $\sm{n-k}$ is now at most $D_0$.
+
+\textbf{Conditional moments.} Define the nonnegative multiplicative function
+$g_s$ by $g_s(p^j)=(j+1)^s-j^s$ for $j\ge1$ and $g_s(1)=1$. Then
+$\tau(m)^s=\sum_{d\mid m}g_s(d)$. Sum this expansion on the retained
+integers for a fixed $h<k\le K$. Apply (1) to each term and enlarge the
+positive sum to all $y$-smooth $d$. After division by $S$, the resulting bound
+is $1+o(1)$ times an Euler product. The local coefficient at $p^j$ is $g_s(p^j)$
+times the factor from $(Q,d)V_d/(dV)$, with incompatible conditions assigned zero.
+
+\newpage
+{\large\bfseries The remaining shifts}
+
+For $p\le2h$, put $v=v_p(k-c_p)$. If $v<e_p$, the local factor equals
+$(v+1)^s$. If $v\ge e_p$, the coefficient multiplying $g_s(p^j)$ is one
+through $j=e_p$, and $p^{-(j-e_p)}$ afterwards. The local factor is at most
+\[
+ (e_p+1)^s+\sum_{i\ge1}g_s(p^{e_p+i})p^{-i}
+       \le(v+1)^s(1+C_s/p).
+\]
+The estimate follows from $g_s(p^{e+i})\le(e+1)^s(i+1)^s$ and the
+convergence of $\sum_{i\ge1}(i+1)^s2^{1-i}$. For $p\in\mathcal P$, the
+coefficient multiplying $g_s(p^j)$ is at most $p^{1-j}/(p-h)$. Hence the
+local factor is bounded above by
+\[
+          1+\frac{2^s-1}{p}+O_s((h+1)/p^2).
+\]
+Summing the errors over $p>2h$ gives $O_s(1)$. Mertens' estimate for both
+prime ranges bounds the original sum of $\tau(\sm{n-k})^s$ over the retained
+integers by
+\[
+                 O_s\big(S\tau(D(k))^s(\log h)^{C_s}
+                            (\log y)^{2^s-1}\big).
+\]
+The uniform relative error in (1) is absorbed by the implied constant.
+The union bound and Markov's inequality now show that the proportion relative
+to $S$ lost to any $h<k\le K$ with $B\tau(\sm{n-k})>k+2$ is at most
+\[
+ O_{s,B}\!\left((\log h)^{C_s}(\log y)^{2^s-1}
+                 \sum_{k>h}\frac{\tau(D(k))^s}{k^s}\right)
+ \le (\log y)^{2^s-1+a(1-s)+o(1)}=o(1).
+\]
+Here $\tau(D(k))=k^{o(1)}$ because the finitely many centers are fixed.
+
+Finally, a given $m=n-k$ affects at most $B\tau(m)$ positive shifts with
+$B\tau(m_{\le y})>k+2$. If one of them exceeds $K$, then $\tau(m)>K/B$.
+Thus among all integers in $(X,2X]$ the number lost to $k>K$ is at most
+\[
+        \frac{B^2}{K}\sum_{m\le2X}\tau(m)^2
+               \ll_B XL^3/K=o(S).
+\]
+The divisor sum bound follows from $\tau(m)^2\le d_4(m)$, where $d_4$ counts
+ordered factorizations into four factors. Altogether $(1-o(1))S=X^{1-o(1)}$
+integers have precisely the stated exceptional shifts. \hfill$\square$
+
+\textbf{Checking the fourteen shifts.}
+With the specified centers, $D(k)=2^{v_2(k+8)}5^{v_5(k+30)}w$, where $w$
+is $k$ stripped of its factors 2 and 5. The bound $\tau(w)\le2w^{1/3}$ follows
+by maximizing $(e+1)^3/p^e$ at each allowed prime. For $p=3,7$ the maxima
+are $3,8/7$; all primes $p\ge11$ have maximum one. If
+$2^j\le k<2^{j+1}$ and $j\ge18$, then
+$4\tau(D(k))\le4(j+2)(j+4)k^{1/3}\le k$. The last inequality holds
+at $j=18$ and the bounding polynomial grows by a factor below $2^{2/3}$ per
+step. For $1\le k<2^{18}$ count the divisors of $k$ coprime to 10 and multiply
+by $(1+v_2(k+8))(1+v_5(k+30))$. The accompanying
+\texttt{research/prime-branches/sharpness.py} checks all 262,143 values and
+also verifies $2\tau(D(k))\le k+2$ at every exception.
+\end{document}

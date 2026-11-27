@@ -1,0 +1,3 @@
+all q from 1 through 1000000000000; largest n 21000000000000000000000000000000000021
+explicit small checks 16; q residues modulo 17160: [11879, 13199, 17159]
+parameters in those classes 174825174; after sieve 574; largest individual failing shift 88; unresolved 0

@@ -1,0 +1,284 @@
+{
+  "fourteen": [
+    {
+      "bound": 37,
+      "tested": 35,
+      "retained": 35,
+      "k15": 6,
+      "k36": 10,
+      "both": 0,
+      "mean_recorded_failures": 40.17142857142857
+    },
+    {
+      "bound": 251,
+      "tested": 35,
+      "retained": 11,
+      "k15": 1,
+      "k36": 7,
+      "both": 0,
+      "mean_recorded_failures": 41.27272727272727
+    },
+    {
+      "bound": 997,
+      "tested": 35,
+      "retained": 6,
+      "k15": 1,
+      "k36": 3,
+      "both": 0,
+      "mean_recorded_failures": 37.333333333333336
+    },
+    {
+      "bound": 4001,
+      "tested": 35,
+      "retained": 4,
+      "k15": 0,
+      "k36": 3,
+      "both": 0,
+      "mean_recorded_failures": 36
+    },
+    {
+      "bound": 30011,
+      "tested": 35,
+      "retained": 4,
+      "k15": 0,
+      "k36": 3,
+      "both": 0,
+      "mean_recorded_failures": 36
+    }
+  ],
+  "fourteen-valuations": [
+    {
+      "bound": 37,
+      "tested": 17,
+      "retained": 17,
+      "k15": 2,
+      "k36": 4,
+      "both": 0,
+      "mean_recorded_failures": 38.94117647058823
+    },
+    {
+      "bound": 251,
+      "tested": 17,
+      "retained": 3,
+      "k15": 0,
+      "k36": 2,
+      "both": 0,
+      "mean_recorded_failures": 42.333333333333336
+    },
+    {
+      "bound": 997,
+      "tested": 17,
+      "retained": 1,
+      "k15": 0,
+      "k36": 0,
+      "both": 0,
+      "mean_recorded_failures": 35
+    },
+    {
+      "bound": 4001,
+      "tested": 17,
+      "retained": 1,
+      "k15": 0,
+      "k36": 0,
+      "both": 0,
+      "mean_recorded_failures": 35
+    },
+    {
+      "bound": 30011,
+      "tested": 17,
+      "retained": 1,
+      "k15": 0,
+      "k36": 0,
+      "both": 0,
+      "mean_recorded_failures": 35
+    }
+  ],
+  "near-prime": [
+    {
+      "bound": 37,
+      "tested": 256,
+      "retained": 256,
+      "k15": 82,
+      "k36": 100,
+      "both": 29,
+      "mean_recorded_failures": 39.46484375
+    },
+    {
+      "bound": 251,
+      "tested": 256,
+      "retained": 89,
+      "k15": 43,
+      "k36": 47,
+      "both": 19,
+      "mean_recorded_failures": 39.60674157303371
+    },
+    {
+      "bound": 997,
+      "tested": 256,
+      "retained": 60,
+      "k15": 34,
+      "k36": 34,
+      "both": 16,
+      "mean_recorded_failures": 38.96666666666667
+    },
+    {
+      "bound": 4001,
+      "tested": 256,
+      "retained": 44,
+      "k15": 27,
+      "k36": 25,
+      "both": 13,
+      "mean_recorded_failures": 39.27272727272727
+    },
+    {
+      "bound": 30011,
+      "tested": 256,
+      "retained": 24,
+      "k15": 18,
+      "k36": 13,
+      "both": 8,
+      "mean_recorded_failures": 39.25
+    }
+  ],
+  "near-prime-valuations": [
+    {
+      "bound": 37,
+      "tested": 199,
+      "retained": 199,
+      "k15": 60,
+      "k36": 82,
+      "both": 22,
+      "mean_recorded_failures": 39.391959798994975
+    },
+    {
+      "bound": 251,
+      "tested": 199,
+      "retained": 61,
+      "k15": 30,
+      "k36": 34,
+      "both": 14,
+      "mean_recorded_failures": 39.704918032786885
+    },
+    {
+      "bound": 997,
+      "tested": 199,
+      "retained": 43,
+      "k15": 24,
+      "k36": 26,
+      "both": 11,
+      "mean_recorded_failures": 38.86046511627907
+    },
+    {
+      "bound": 4001,
+      "tested": 199,
+      "retained": 32,
+      "k15": 20,
+      "k36": 21,
+      "both": 11,
+      "mean_recorded_failures": 39
+    },
+    {
+      "bound": 30011,
+      "tested": 199,
+      "retained": 17,
+      "k15": 11,
+      "k36": 11,
+      "both": 6,
+      "mean_recorded_failures": 39.1764705882353
+    }
+  ],
+  "preexisting-controls": [
+    {
+      "bound": 37,
+      "tested": 720,
+      "retained": 720,
+      "k15": 281,
+      "k36": 312,
+      "both": 123,
+      "mean_recorded_failures": 38.83611111111111
+    },
+    {
+      "bound": 251,
+      "tested": 720,
+      "retained": 350,
+      "k15": 179,
+      "k36": 196,
+      "both": 100,
+      "mean_recorded_failures": 38.37714285714286
+    },
+    {
+      "bound": 997,
+      "tested": 720,
+      "retained": 234,
+      "k15": 138,
+      "k36": 146,
+      "both": 88,
+      "mean_recorded_failures": 37.82905982905983
+    },
+    {
+      "bound": 4001,
+      "tested": 720,
+      "retained": 156,
+      "k15": 100,
+      "k36": 116,
+      "both": 74,
+      "mean_recorded_failures": 37.96153846153846
+    },
+    {
+      "bound": 30011,
+      "tested": 720,
+      "retained": 107,
+      "k15": 78,
+      "k36": 87,
+      "both": 63,
+      "mean_recorded_failures": 38.06542056074766
+    }
+  ],
+  "preexisting-controls-valuations": [
+    {
+      "bound": 37,
+      "tested": 566,
+      "retained": 566,
+      "k15": 235,
+      "k36": 252,
+      "both": 100,
+      "mean_recorded_failures": 38.58657243816254
+    },
+    {
+      "bound": 251,
+      "tested": 566,
+      "retained": 277,
+      "k15": 148,
+      "k36": 155,
+      "both": 80,
+      "mean_recorded_failures": 38.187725631768956
+    },
+    {
+      "bound": 997,
+      "tested": 566,
+      "retained": 185,
+      "k15": 113,
+      "k36": 116,
+      "both": 70,
+      "mean_recorded_failures": 37.6972972972973
+    },
+    {
+      "bound": 4001,
+      "tested": 566,
+      "retained": 118,
+      "k15": 79,
+      "k36": 90,
+      "both": 59,
+      "mean_recorded_failures": 37.99152542372882
+    },
+    {
+      "bound": 30011,
+      "tested": 566,
+      "retained": 81,
+      "k15": 61,
+      "k36": 68,
+      "both": 51,
+      "mean_recorded_failures": 37.864197530864196
+    }
+  ]
+}

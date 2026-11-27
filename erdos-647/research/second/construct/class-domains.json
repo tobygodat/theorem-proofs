@@ -1,0 +1,32 @@
+{
+  "16": {
+    "coarse_profiles": 840,
+    "nonempty_domains": 214,
+    "all_wheel_classes": 1724310000,
+    "single_coordinate_candidates": 38226,
+    "exact_0_all": 1488,
+    "exact_0_new": 261,
+    "exact_1_all": 24046,
+    "exact_1_new": 12645
+  },
+  "56": {
+    "coarse_profiles": 105,
+    "nonempty_domains": 17,
+    "all_wheel_classes": 325155600,
+    "single_coordinate_candidates": 2681,
+    "exact_0_all": 84,
+    "exact_0_new": 0,
+    "exact_1_all": 1776,
+    "exact_1_new": 395
+  },
+  "120": {
+    "coarse_profiles": 105,
+    "nonempty_domains": 22,
+    "all_wheel_classes": 361912320,
+    "single_coordinate_candidates": 4425,
+    "exact_0_all": 156,
+    "exact_0_new": 0,
+    "exact_1_all": 2792,
+    "exact_1_new": 547
+  }
+}

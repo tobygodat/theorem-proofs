@@ -1,0 +1,13 @@
+Gaussian norm finite check [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 39, 45] exceptions [(1, 1, 5), (3, 13, 1), (5, 41, 5)]
+through 4199 unresolved 0 certificates {'periodic': 206, 'switched': 16, 'switched prefix': 1309, 'small exponent': 100}
+interval 4199 4199 closed stages {1441440: 1} remaining []
+certificates {'periodic': 206, 'switched': 16, 'switched prefix': 1309, 'small exponent': 100} sha256 dfe4ee07e086c2d1dc97aee11c02ec4ee2ead2061489e4b83a9f55186959bb66
+Gaussian norm finite check [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 39, 45] exceptions [(1, 1, 5), (3, 13, 1), (5, 41, 5)]
+interval 5015 5015 closed stages {4410806400: 1} remaining []
+certificates {'periodic': 979, 'switched': 73, 'switched prefix': 32, 'small exponent': 100} sha256 3f27005e8605c98aa943135e2331e21ae0c6bbf709ff7d4a0cae48b3f8cab6a0
+Gaussian norm finite check [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 39, 45] exceptions [(1, 1, 5), (3, 13, 1), (5, 41, 5)]
+interval 7709 7709 closed stages {720: 1} remaining []
+certificates {'periodic': 156, 'switched': 4, 'switched prefix': 251, 'small exponent': 100} sha256 7cb3ceeca24b985e2beca3cbd94b5720cc8f376c041c002f543b84a255379551
+Gaussian norm finite check [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 39, 45] exceptions [(1, 1, 5), (3, 13, 1), (5, 41, 5)]
+interval 8075 8075 closed stages {5040: 1} remaining []
+certificates {'periodic': 381, 'switched': 40, 'switched prefix': 2650, 'small exponent': 100} sha256 a00ad48d0cb6ec40c7e96cc0d2b8a18453497114ed6c72fca5bfb9d879d4b206

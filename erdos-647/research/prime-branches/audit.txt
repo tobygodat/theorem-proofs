@@ -1,0 +1,6 @@
+matched 13 forms, 64001 indices, 865 sieve survivors, 0 emitted rows
+matched 14 forms, 196625 indices, 146 sieve survivors, 0 emitted rows
+matched 13 forms, 262151 indices, 46 sieve survivors, 0 emitted rows
+matched 13 forms, 65 indices, 1 sieve survivors, 1 emitted rows
+matched 13 forms, 65 indices, 1 sieve survivors, 1 emitted rows
+direct modular marking and Fermat comparison passed

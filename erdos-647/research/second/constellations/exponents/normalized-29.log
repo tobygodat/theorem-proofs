@@ -1,0 +1,6 @@
+exceptional bases {6: [(1, 5), (2, 7), (12, 13)], 18: [(4, 13)], 12: [(1, 11), (2, 13), (6, 7)]}
+half width 29
+line 0 (1, 2, -5) end 720 open 0 leaves {'O': 127, 'C': 3}
+line 1 (2, 1, 8) end 720 open 0 leaves {'O': 124, 'C': 1}
+line 2 (2, 1, 35) end 720720 open 0 leaves {'O': 169}
+unresolved []

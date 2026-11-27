@@ -1,0 +1,4 @@
+ranked {'outside14': (35.46875, 37.0), 'violations': (47.375, 48.5), 'excess': (865.40625, 684.0), 'prime14': (2.09375, 2.0)}
+random {'outside14': (38.34375, 38.0), 'violations': (50.40625, 51.0), 'excess': (1129.125, 900.0), 'prime14': (1.9375, 2.0)}
+aligned {'outside14': (29.8125, 30.5), 'violations': (42.1875, 42.5), 'excess': (664.21875, 544.5), 'prime14': (1.625, 1.0)}
+paired wins/ties/losses 20 2 10

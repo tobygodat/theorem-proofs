@@ -1,0 +1,7 @@
+depth 0 sources 23376 new 12573 cumulative_images 4119094
+depth 1 sources 12573 new 4 cumulative_images 7246831
+depth 2 sources 4 new 0 cumulative_images 7248720
+maps 1382 expanded 35953 image_occurrences 7248720 translated_occurrences 1296334 exact_small_inspections 0 min 3629244273707412360 max 1034744032910756575294383973525645516920 new_scores 8s=7530 8t=4 9s=3559 9t=1 10s=1208 11s=249 12s=24 13s=2
+real 14.17
+user 14.13
+sys 0.02

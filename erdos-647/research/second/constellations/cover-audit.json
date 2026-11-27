@@ -1,0 +1,12 @@
+[
+  {
+    "family": "dyadic",
+    "sampled_open_classes": 48,
+    "additionally_confirmed_surviving_classes": 12
+  },
+  {
+    "family": "ternary",
+    "sampled_open_classes": 48,
+    "additionally_confirmed_surviving_classes": 6
+  }
+]

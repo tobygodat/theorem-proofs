@@ -1,0 +1,18 @@
+exceptional bases {6: [(1, 5), (2, 7), (12, 13)], 18: [(4, 13)], 12: [(1, 11), (2, 13), (6, 7)]}
+half width 100
+line 0 (1, 1, -63) end 4410806400 open 111 leaves {'O': 858}
+line 1 (1, 1, -45) end 4410806400 open 654 leaves {'O': 3212}
+line 2 (1, 1, -34) end 720 open 0 leaves {'O': 150}
+line 3 (1, 1, -32) end 4410806400 open 204 leaves {'C': 1, 'O': 801}
+line 4 (1, 2, -149) end 120 open 0 leaves {'O': 120}
+line 5 (1, 2, -5) end 720 open 0 leaves {'O': 127, 'C': 3}
+line 6 (2, 1, -59) end 4410806400 open 542 leaves {'O': 2346}
+line 7 (2, 1, -43) end 4410806400 open 48 leaves {'O': 945}
+line 8 (2, 1, -30) end 4410806400 open 258 leaves {'O': 1614}
+line 9 (2, 1, 8) end 720 open 0 leaves {'O': 124, 'C': 1}
+line 10 (2, 1, 35) end 720720 open 0 leaves {'O': 169}
+line 11 (2, 1, 65) end 720720 open 0 leaves {'O': 153}
+line 12 (2, 1, 89) end 120 open 0 leaves {'O': 120}
+line 13 (2, 1, 138) end 5040 open 0 leaves {'O': 152}
+line 14 (2, 1, 161) end 4410806400 open 52 leaves {'O': 474}
+unresolved [(1, 1, -63, 111), (1, 1, -45, 654), (1, 1, -32, 204), (2, 1, -59, 542), (2, 1, -43, 48), (2, 1, -30, 258), (2, 1, 161, 52)]

@@ -1,0 +1,8 @@
+interval (10010000000000000000000, 10050000000000000000000]
+multiples of 360360 111000111000111
+after 17,19,23,29 4352602047551
+after all 13-shift filters 372163347
+excluded by factorization 372163347
+largest shift in factorization stage 96
+unresolved 0
+threads 12 wall_seconds 158.37

@@ -1,0 +1,38 @@
+HIT [B16(0,0,35)[1e22,3e23]] t=6250078 n=233756173830022013570400 N=33 bulk=29 K14=10/14 E=304 max_k=1404 d14=1 sb=1367
+DONE B16(0,0,35)[1e22,3e23] sec=5.88482 scr=30935 ex=29 loc_N=27 loc_b=14 loc_K14=10 loc_E=204 loc_br8=27
+HIT [B16(0,20,0)[1e22,3e23]] t=7968599 n=298029777781172668751520 N=21 bulk=12 K14=5/14 E=294 max_k=440 d14=4 sb=1229 GLOBAL_N
+DONE B16(0,20,0)[1e22,3e23] sec=5.83719 scr=30020 ex=28 loc_N=21 loc_b=12 loc_K14=9 loc_E=168 loc_br8=29
+HIT [B16(0,20,35)[1e22,3e23]] t=2939937 n=109955208416935707745920 N=35 bulk=31 K14=10/14 E=704 max_k=468 d14=0 sb=1904
+DONE B16(0,20,35)[1e22,3e23] sec=6.09908 scr=29136 ex=33 loc_N=26 loc_b=13 loc_K14=10 loc_E=208 loc_br8=27
+DONE B16(16,0,0)[1e22,3e23] sec=5.15916 scr=30064 ex=18 loc_N=28 loc_b=19 loc_K14=8 loc_E=130 loc_br8=28
+DONE B16(16,0,35)[1e22,3e23] sec=6.58232 scr=31753 ex=37 loc_N=22 loc_b=14 loc_K14=9 loc_E=208 loc_br8=28
+DONE B16(16,20,0)[1e22,3e23] sec=5.71234 scr=29454 ex=25 loc_N=25 loc_b=13 loc_K14=9 loc_E=164 loc_br8=32
+DONE B16(16,20,35)[1e22,3e23] sec=5.9329 scr=30946 ex=27 loc_N=24 loc_b=15 loc_K14=9 loc_E=228 loc_br8=29
+HIT [C(16;31:0,37:34)] t=564256 n=21103499766639983893200 N=22 bulk=16 K14=8/14 E=1584 max_k=720 d14=4 sb=1128 GLOBAL_BR8
+DONE C(16;31:0,37:34) sec=2.07643 scr=11372 ex=12 loc_N=22 loc_b=16 loc_K14=9 loc_E=108 loc_br8=22
+DONE C(16;31:0,37:29) sec=1.93648 scr=11188 ex=9 loc_N=27 loc_b=22 loc_K14=10 loc_E=260 loc_br8=27
+HIT [C(16;31:0,37:33)] t=1311736 n=49059632518720227003600 N=35 bulk=31 K14=10/14 E=1200 max_k=440 d14=0 sb=1942
+DONE C(16;31:0,37:33) sec=2.0287 scr=11329 ex=10 loc_N=28 loc_b=22 loc_K14=10 loc_E=408 loc_br8=28
+DONE C(16;31:0,37:32) sec=1.94607 scr=11110 ex=9 loc_N=28 loc_b=22 loc_K14=8 loc_E=276 loc_br8=28
+DONE C(16;31:0,37:35) sec=1.86369 scr=11797 ex=6 loc_N=31 loc_b=25 loc_K14=8 loc_E=208 loc_br8=31
+DONE C(16;31:0,37:36) sec=2.17734 scr=10399 ex=14 loc_N=29 loc_b=23 loc_K14=9 loc_E=352 loc_br8=29
+DONE C(16;31:19,37:0) sec=2.16256 scr=11315 ex=13 loc_N=31 loc_b=25 loc_K14=9 loc_E=144 loc_br8=31
+DONE C(16;31:17,37:0) sec=1.96541 scr=10894 ex=9 loc_N=30 loc_b=22 loc_K14=8 loc_E=214 loc_br8=32
+DONE C(16;31:22,37:0) sec=2.36506 scr=12442 ex=13 loc_N=26 loc_b=12 loc_K14=8 loc_E=300 loc_br8=32
+HIT [C(16;31:25,37:0)] t=1129202 n=42232759704042463155600 N=24 bulk=18 K14=8/14 E=968 max_k=592 d14=2 sb=1552
+DONE C(16;31:25,37:0) sec=2.02601 scr=11587 ex=8 loc_N=24 loc_b=18 loc_K14=8 loc_E=228 loc_br8=24
+HIT [C(0;31:22,37:0)] t=1012935 n=37884312818779696869600 N=25 bulk=19 K14=8/14 E=756 max_k=1944 d14=4 sb=1265
+HIT [C(0;31:22,37:0)] t=1220804 n=45658721552117589115200 N=25 bulk=19 K14=8/14 E=832 max_k=456 d14=5 sb=1259
+DONE C(0;31:22,37:0) sec=2.45481 scr=11389 ex=21 loc_N=25 loc_b=19 loc_K14=9 loc_E=200 loc_br8=25
+DONE C(0;31:25,37:0) sec=2.4478 scr=10790 ex=18 loc_N=27 loc_b=21 loc_K14=9 loc_E=322 loc_br8=27
+DONE C(0;31:27,37:0) sec=1.89939 scr=10788 ex=10 loc_N=31 loc_b=26 loc_K14=9 loc_E=418 loc_br8=31
+DONE C(0;31:28,37:0) sec=1.93334 scr=10986 ex=9 loc_N=25 loc_b=12 loc_K14=8 loc_E=188 loc_br8=32
+DONE C(0;31:21,37:0) sec=2.54783 scr=11723 ex=19 loc_N=28 loc_b=23 loc_K14=9 loc_E=244 loc_br8=28
+DONE C(0;31:0,37:28) sec=2.34387 scr=11200 ex=14 loc_N=26 loc_b=14 loc_K14=9 loc_E=152 loc_br8=30
+DONE C(0;31:0,37:27) sec=2.15277 scr=12291 ex=9 loc_N=31 loc_b=26 loc_K14=9 loc_E=288 loc_br8=31
+DONE C(0;31:0,37:26) sec=2.04622 scr=11136 ex=13 loc_N=30 loc_b=24 loc_K14=9 loc_E=192 loc_br8=30
+HIT [C(0;31:0,37:25)] t=1294226 n=48404740818016593410400 N=34 bulk=30 K14=10/14 E=856 max_k=432 d14=2 sb=1677
+DONE C(0;31:0,37:25) sec=1.95003 scr=11287 ex=11 loc_N=26 loc_b=21 loc_K14=10 loc_E=192 loc_br8=26
+HIT [C(0;31:0,37:23)] t=531629 n=19883237542804692856800 N=24 bulk=11 K14=1/14 E=294 max_k=252 d14=5 sb=1250 GLOBAL_BULK
+DONE C(0;31:0,37:23) sec=2.16115 scr=11762 ex=16 loc_N=24 loc_b=11 loc_K14=9 loc_E=150 loc_br8=30
+DONE B16(0,0,0)[1e23,3e23] sec=6.66524 scr=41401 ex=23 loc_N=25 loc_b=13 loc_K14=8 loc_E=132 loc_br8=29

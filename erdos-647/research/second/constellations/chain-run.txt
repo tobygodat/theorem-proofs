@@ -1,0 +1,1 @@
+indices 11217122 above_1e22 11214624 invalid_2adic 661793 reached_modular_powers 1671499 anchors 0 1239628 4190588 2037790 2964052 785064 0 0 0 0 0 0 0 0 0 finished_by_passing_count 0 0 0 0 0 0 0 0 0 0 0 13 0 0 0

@@ -1,0 +1,103 @@
+{
+  "runs": {
+    "first": {
+      "rows": 2400,
+      "indices": 182820571045,
+      "after_sieve": 32169587,
+      "all_14_pass_screen": 0,
+      "all_13_pass_screen": 0
+    },
+    "grid": {
+      "rows": 541440,
+      "indices": 139336704923,
+      "after_sieve": 2991603,
+      "all_14_pass_screen": 0,
+      "all_13_pass_screen": 0
+    },
+    "extension": {
+      "rows": 541440,
+      "indices": 367348901318,
+      "after_sieve": 7893342,
+      "all_14_pass_screen": 0,
+      "all_13_pass_screen": 0
+    },
+    "complete-0": {
+      "rows": 143616,
+      "indices": 248632989745,
+      "after_sieve": 3467641,
+      "all_14_pass_screen": 0,
+      "all_13_pass_screen": 1
+    },
+    "complete-35": {
+      "rows": 143616,
+      "indices": 248632989773,
+      "after_sieve": 3463712,
+      "all_14_pass_screen": 0,
+      "all_13_pass_screen": 1
+    },
+    "lift95-0": {
+      "rows": 143616,
+      "indices": 248632989754,
+      "after_sieve": 1470732,
+      "all_14_pass_screen": 0,
+      "all_13_pass_screen": 0
+    },
+    "lift95-35": {
+      "rows": 143616,
+      "indices": 248632989749,
+      "after_sieve": 1469538,
+      "all_14_pass_screen": 0,
+      "all_13_pass_screen": 1
+    }
+  },
+  "exhaustive_interval_inclusive": [
+    10001000000000000000000,
+    80000000000000000000000
+  ],
+  "complete_classes": [
+    {
+      "r5": 70,
+      "r7": 0,
+      "R": 1869187320,
+      "M": 6054048000,
+      "raw_n": 11562346383775,
+      "wheel_n": 248632989745,
+      "earlier_overlap": 0,
+      "all_14_survived": 0
+    },
+    {
+      "r5": 70,
+      "r7": 35,
+      "R": 2734051320,
+      "M": 6054048000,
+      "raw_n": 11562346383775,
+      "wheel_n": 248632989773,
+      "earlier_overlap": 0,
+      "all_14_survived": 0
+    },
+    {
+      "r5": 95,
+      "r7": 0,
+      "R": 658377720,
+      "M": 6054048000,
+      "raw_n": 11562346383775,
+      "wheel_n": 248632989754,
+      "earlier_overlap": 29489008155,
+      "all_14_survived": 0
+    },
+    {
+      "r5": 95,
+      "r7": 35,
+      "R": 1523241720,
+      "M": 6054048000,
+      "raw_n": 11562346383775,
+      "wheel_n": 248632989749,
+      "earlier_overlap": 29489008097,
+      "all_14_survived": 0
+    }
+  ],
+  "raw_n_in_complete_classes": 46249385535100,
+  "index_tests": 1684038136307,
+  "repeated_indices": 58978016252,
+  "distinct_wheel_indices": 1625060120055
+}

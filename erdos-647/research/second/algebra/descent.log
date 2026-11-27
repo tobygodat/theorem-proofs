@@ -1,0 +1,6 @@
+all integers from 25 through 100000 fail by shift 6
+nonzero residue classes covered 360359 largest covering shift 24
+divisors of 360360 total 192 above 24 172 structural/direct failures 2 170 largest direct shift 4
+proper divisors of the fourteen-prime integer total 27647 above 24 27625 structural/direct failures 24967 2658 largest direct shift 8
+proper divisors of the 17-shift prefix example total 17279 above 24 17258 structural/direct failures 15236 2022 largest direct shift 7
+proper divisors of the example with 22 violations total 442367 above 24 442343 structural/direct failures 423221 19122 largest direct shift 10

@@ -1,0 +1,93 @@
+{
+  "actual": {
+    "endpoint": 77733076741658784646200,
+    "prime_forms_checked": 14,
+    "first_failure": 11,
+    "first_failure_tau": 16,
+    "K": 50000000,
+    "maximum_tau_through_n": 829440,
+    "band_cofactor_tau_bound": 57600,
+    "band_primes": 2879,
+    "band_primes_hitting_first_K": 2879,
+    "minimum_hit_shift_in_first_K": 9366,
+    "inner_band_primes": 941,
+    "inner_primes_outside_Konyagin_arc": 941,
+    "inner_primes_dividing_binomial_by_two_multiples": 941,
+    "small_hits_factored": [
+      [
+        9366,
+        64
+      ],
+      [
+        25891,
+        16
+      ],
+      [
+        40027,
+        32
+      ],
+      [
+        40286,
+        128
+      ],
+      [
+        42570,
+        192
+      ]
+    ]
+  },
+  "binomial": {
+    "n": 40000085714,
+    "K": 200000,
+    "illustrative_W": 3,
+    "eligible_prime_products": 1265,
+    "outside_all_arcs_and_hitting_only_passing_shifts": 405,
+    "maximum_tau_through_n": 3072
+  },
+  "sifted": {
+    "K": 100000000000,
+    "n": 10000000000033333333333,
+    "R": 4096,
+    "primes_in_interval": 62113,
+    "primes_outside_arc_with_two_passing_shifts": 62099,
+    "maximum_tau_through_n": 552960
+  },
+  "selberg_identity_cutoffs": [
+    11,
+    23,
+    47
+  ],
+  "in_range": {
+    "p": "2^521-1",
+    "K": "p-1",
+    "local_roughness": 120,
+    "endpoint_decimal_digits": 314,
+    "confirmed_band_prime": 1,
+    "passing_multiples_in_binomial_numerator": 2
+  },
+  "crt": [
+    {
+      "K": 512,
+      "prefix_length": 1024,
+      "W": 2,
+      "A": 3,
+      "Y": 195,
+      "controlled_large_primes": 128,
+      "band_primes_with_two_legal_labels": 13,
+      "prime_products_checked_against_every_denominator": 12,
+      "modulus_bits": 2958
+    },
+    {
+      "K": 2048,
+      "prefix_length": 4096,
+      "W": 3,
+      "A": 5,
+      "Y": 325,
+      "controlled_large_primes": 498,
+      "band_primes_with_two_legal_labels": 25,
+      "prime_products_checked_against_every_denominator": 53,
+      "modulus_bits": 11850
+    }
+  ],
+  "factorial_removal_examples": 3
+}

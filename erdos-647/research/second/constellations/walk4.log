@@ -1,0 +1,31 @@
+depth 0 sources 21168 next 137375 distinct_examined 527472
+depth 1 sources 137375 next 34571 distinct_examined 1521493
+depth 2 sources 34571 next 28608 distinct_examined 1994181
+depth 3 sources 28608 next 17796 distinct_examined 2358555
+depth 4 sources 17796 next 12246 distinct_examined 2609304
+depth 5 sources 12246 next 8135 distinct_examined 2788936
+depth 6 sources 8135 next 5634 distinct_examined 2916805
+depth 7 sources 5634 next 3716 distinct_examined 3004960
+depth 8 sources 3716 next 2468 distinct_examined 3064742
+depth 9 sources 2468 next 1707 distinct_examined 3106935
+depth 10 sources 1707 next 1246 distinct_examined 3135504
+depth 11 sources 1246 next 901 distinct_examined 3156656
+depth 12 sources 901 next 519 distinct_examined 3171567
+depth 13 sources 519 next 403 distinct_examined 3181044
+depth 14 sources 403 next 264 distinct_examined 3188097
+depth 15 sources 264 next 198 distinct_examined 3193049
+depth 16 sources 198 next 108 distinct_examined 3196256
+depth 17 sources 108 next 117 distinct_examined 3198399
+depth 18 sources 117 next 84 distinct_examined 3200039
+depth 19 sources 84 next 60 distinct_examined 3201474
+depth 20 sources 60 next 40 distinct_examined 3202517
+depth 21 sources 40 next 35 distinct_examined 3203212
+depth 22 sources 35 next 18 distinct_examined 3203773
+depth 23 sources 18 next 7 distinct_examined 3204123
+depth 24 sources 7 next 3 distinct_examined 3204225
+depth 25 sources 3 next 2 distinct_examined 3204290
+depth 26 sources 2 next 8 distinct_examined 3204344
+depth 27 sources 8 next 2 distinct_examined 3204463
+depth 28 sources 2 next 0 distinct_examined 3204481
+expansion_complete 277439 scores 4=154004 5=55043 6=28659 7=19012 8=11530 9=5751 10=2190 11=623 12=149 13=15 14=1
+indices 3204481 above_1e22 3179959 invalid_2adic 321581 reached_modular_powers 2862974 anchors 3204481 0 0 0 0 0 0 0 0 0 0 0 0 0 0 finished_by_passing_count 0 0 0 0 154004 55043 28659 19012 11530 5751 2190 623 149 15 1

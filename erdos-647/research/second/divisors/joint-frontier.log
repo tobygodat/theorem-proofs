@@ -1,0 +1,4 @@
+D 28 {}
+D 29 {7: [1, 7, 19, 23, 29], 15: [1, 3, 5, 15, 17, 19, 23, 25, 29]}
+first row 7 residue 7 modulo 12673
+first row 15 residue 15 modulo 5386025

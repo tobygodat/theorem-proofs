@@ -1,0 +1,7 @@
+{
+  "seeds": 23376,
+  "counts": {
+    "candidate_patterns": 889959,
+    "two_primes_screened": 16683
+  }
+}

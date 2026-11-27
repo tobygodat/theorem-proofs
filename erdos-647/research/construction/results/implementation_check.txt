@@ -1,0 +1,2 @@
+{"block_boundary": {"counts": [185071, 35363, 6795, 1305, 234, 45], "matched": 45, "multipliers": 262183}, "high_n_crt": {"counts": [2112, 492], "matched": 492, "multipliers": 3584}}
+Tail and factor stripping agree with direct divisor enumeration at five n, including 24.

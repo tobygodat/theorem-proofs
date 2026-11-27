@@ -1,0 +1,4 @@
+43443919145019172099320 same 41 violations via exact global maximum tau 737280 and H1 last shift 820065
+72202229965910728003320 same 37 violations via exact global maximum tau 786432 and H1 last shift 892521
+12080897174327727465720 same 40 violations via exact global maximum tau 589824 and H1 last shift 662536
+23275661897926209091320 same 29 violations via exact global maximum tau 645120 and H1 last shift 739055

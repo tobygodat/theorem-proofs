@@ -1,0 +1,3 @@
+Every 360360*t for 1 <= t <= 1000000000 has an even source with excess at least 3.
+Multipliers inspected after the small-prime filter: 81018
+Small-prime filtering starts at t = 267

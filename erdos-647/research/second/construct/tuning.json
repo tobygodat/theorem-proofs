@@ -1,0 +1,182 @@
+{
+  "indices": 6442450944,
+  "chosen": {
+    "pack": 251,
+    "early": 401,
+    "late": 30011
+  },
+  "runs": [
+    {
+      "pack": 137,
+      "early": 193,
+      "late": 4001,
+      "seconds": 0.3398262499831617,
+      "counts": "indices 6442450944 early 29364416 deep 57486 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 193,
+      "late": 12007,
+      "seconds": 0.1723778749583289,
+      "counts": "indices 6442450944 early 29364416 deep 10305 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 193,
+      "late": 30011,
+      "seconds": 0.13916308397892863,
+      "counts": "indices 6442450944 early 29364416 deep 2873 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 401,
+      "late": 4001,
+      "seconds": 0.3390676659764722,
+      "counts": "indices 6442450944 early 5060609 deep 57486 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 401,
+      "late": 12007,
+      "seconds": 0.15313724998850375,
+      "counts": "indices 6442450944 early 5060609 deep 10305 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 401,
+      "late": 30011,
+      "seconds": 0.12564487505005673,
+      "counts": "indices 6442450944 early 5060609 deep 2873 prime_hits",
+      "repeat_seconds": 0.12004058301681653
+    },
+    {
+      "pack": 137,
+      "early": 709,
+      "late": 4001,
+      "seconds": 0.3231241659959778,
+      "counts": "indices 6442450944 early 1440849 deep 57486 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 709,
+      "late": 12007,
+      "seconds": 0.15898683300474659,
+      "counts": "indices 6442450944 early 1440849 deep 10305 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 709,
+      "late": 30011,
+      "seconds": 0.13092516700271517,
+      "counts": "indices 6442450944 early 1440849 deep 2873 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 1009,
+      "late": 4001,
+      "seconds": 0.32172354095382616,
+      "counts": "indices 6442450944 early 717735 deep 57486 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 1009,
+      "late": 12007,
+      "seconds": 0.1629218750167638,
+      "counts": "indices 6442450944 early 717735 deep 10305 prime_hits"
+    },
+    {
+      "pack": 137,
+      "early": 1009,
+      "late": 30011,
+      "seconds": 0.14245920797111467,
+      "counts": "indices 6442450944 early 717735 deep 2873 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 193,
+      "late": 4001,
+      "seconds": 0.33540379197802395,
+      "counts": "indices 6442450944 early 29364416 deep 57486 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 193,
+      "late": 12007,
+      "seconds": 0.17356608400586993,
+      "counts": "indices 6442450944 early 29364416 deep 10305 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 193,
+      "late": 30011,
+      "seconds": 0.14487462502438575,
+      "counts": "indices 6442450944 early 29364416 deep 2873 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 401,
+      "late": 4001,
+      "seconds": 0.3275622919900343,
+      "counts": "indices 6442450944 early 5060609 deep 57486 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 401,
+      "late": 12007,
+      "seconds": 0.15899804199580103,
+      "counts": "indices 6442450944 early 5060609 deep 10305 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 401,
+      "late": 30011,
+      "seconds": 0.11620595800923184,
+      "counts": "indices 6442450944 early 5060609 deep 2873 prime_hits",
+      "repeat_seconds": 0.1085488329990767
+    },
+    {
+      "pack": 251,
+      "early": 709,
+      "late": 4001,
+      "seconds": 0.3117782910121605,
+      "counts": "indices 6442450944 early 1440849 deep 57486 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 709,
+      "late": 12007,
+      "seconds": 0.14793587499298155,
+      "counts": "indices 6442450944 early 1440849 deep 10305 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 709,
+      "late": 30011,
+      "seconds": 0.11952204100089148,
+      "counts": "indices 6442450944 early 1440849 deep 2873 prime_hits",
+      "repeat_seconds": 0.1161901670275256
+    },
+    {
+      "pack": 251,
+      "early": 1009,
+      "late": 4001,
+      "seconds": 0.3114845000091009,
+      "counts": "indices 6442450944 early 717735 deep 57486 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 1009,
+      "late": 12007,
+      "seconds": 0.15503454103600234,
+      "counts": "indices 6442450944 early 717735 deep 10305 prime_hits"
+    },
+    {
+      "pack": 251,
+      "early": 1009,
+      "late": 30011,
+      "seconds": 0.12395241600461304,
+      "counts": "indices 6442450944 early 717735 deep 2873 prime_hits",
+      "repeat_seconds": 0.11907604098087177
+    }
+  ]
+}

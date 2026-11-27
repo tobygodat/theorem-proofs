@@ -1,0 +1,21 @@
+joint profiles 40 admissible base lifts 2750 of 5400
+individually allowed {1: (1,), 2: (2,), 3: (3,), 4: (4,), 5: (5, 25), 6: (6,), 8: (8, 16), 9: (9, 27, 81), 10: (10, 50), 12: (12,), 18: (18, 54, 162), 20: (20, 100), 24: (24, 48, 96)}
+joint (D8,D24) [(8, 24), (16, 96)]
+extra k 16 allowed smooth parts [16, 32, 64, 128, 256]
+extra k 56 allowed smooth parts [896, 1792, 3584, 6272, 7168, 12544, 14336, 28672, 57344]
+extra k 120 allowed smooth parts [1920, 3840, 7680, 9600, 15360, 19200, 30720, 38400, 61440, 122880, 245760]
+base CRT 658377720 mod 864864000 ordered denominators (1, 2, 3, 4, 5, 6, 16, 9, 10, 12, 18, 100, 96, 9600)
+wheel 13 exact S120 / S16 22528/13125
+wheel 13 exact S120 / S56 2288/2125
+wheel 31 exact S120 / S16 16/15
+wheel 31 exact S120 / S56 429/425
+wheel 37 exact S120 / S16 46/45
+wheel 37 exact S120 / S56 3289/3400
+forms 13 wheel 13 Euler product through 100000 516708095 heuristic per 1e11 at 1e22 0.00636548
+forms 14 wheel 13 Euler product through 100000 3.06561345e+09 heuristic per 1e11 at 1e22 0.000910306
+forms 13 wheel 31 Euler product through 100000 2.26938879e+10 heuristic per 1e11 at 1e22 0.279573
+forms 14 wheel 31 Euler product through 100000 1.42562275e+11 heuristic per 1e11 at 1e22 0.0423326
+forms 13 wheel 37 Euler product through 100000 3.49864105e+10 heuristic per 1e11 at 1e22 0.431008
+forms 14 wheel 37 Euler product through 100000 2.19783507e+11 heuristic per 1e11 at 1e22 0.0652627
+forms 13 wheel 41 Euler product through 100000 5.12301011e+10 heuristic per 1e11 at 1e22 0.631119
+forms 14 wheel 41 Euler product through 100000 3.33745325e+11 heuristic per 1e11 at 1e22 0.0991026
